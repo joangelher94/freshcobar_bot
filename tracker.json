@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
-   "symbol": "RUDY",
-   "t": 1795193041114,
-   "price": 0.00008337,
-   "score": 40,
-   "rc": 1,
-   "checks": {
-    "h1": -65.3,
-    "h4": -65.3,
-    "h24": -69.1
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.503298548638599
-  },
-  {
-   "addr": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "symbol": "FIONA",
-   "t": 1795193042610,
-   "price": 0.00184,
-   "score": 39,
-   "rc": 1,
-   "checks": {
-    "h1": -38.3,
-    "h4": -38.3,
-    "h24": -10.4
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.9934782608695651
-  },
-  {
    "addr": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
    "symbol": "Trader",
    "t": 1795215018110,
@@ -572,7 +538,8 @@
    "rc": 1,
    "checks": {
     "h1": -97.8,
-    "h4": -97.8
+    "h4": -97.8,
+    "h24": -98
    },
    "flags": {
     "sl": true
@@ -590,8 +557,10 @@
     "h1": -9.6,
     "h4": -9.6
    },
-   "flags": {},
-   "peak": 1.639618138424821
+   "flags": {
+    "tp": true
+   },
+   "peak": 2.232588413972662
   },
   {
    "addr": "Xb6V46U9hHHxiJnoAFxiEqEh59owzdt1ZL9q5zpVSoL",
@@ -644,8 +613,8 @@
  ],
  "day": {
   "date": "2026-11-28",
-  "runs": 1,
-  "checked": 45,
+  "runs": 2,
+  "checked": 95,
   "alerts": 0,
   "sent": false
  },
