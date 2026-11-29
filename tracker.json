@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
-   "symbol": "JENSEN",
-   "t": 1795232232441,
-   "price": 0.001618,
-   "score": 34,
-   "rc": 1,
-   "checks": {
-    "h1": -40.8,
-    "h4": -40.8,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.630407911001236
-  },
-  {
    "addr": "2TngN4B7XaoGSKsYvttq5bFAdM4Z4xCSnuyRwGiFpump",
    "symbol": "PUNANI",
    "t": 1795261368262,
@@ -536,20 +519,30 @@
    "rc": 1,
    "checks": {
     "h1": -98.5,
-    "h4": -98.5
+    "h4": -98.5,
+    "h24": -98.6
    },
    "flags": {
     "sl": true
    },
    "peak": 0.01468288444830582
+  },
+  {
+   "addr": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
+   "symbol": "SIS",
+   "t": 1795949008158,
+   "price": 0.003031,
+   "score": 21,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
-  "date": "2026-11-28",
-  "runs": 3,
-  "checked": 152,
-  "alerts": 0,
-  "sent": true
+  "date": "2026-11-29",
+  "runs": 1,
+  "checked": 53,
+  "alerts": 1,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
