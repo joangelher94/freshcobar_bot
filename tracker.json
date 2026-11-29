@@ -1,57 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "2TngN4B7XaoGSKsYvttq5bFAdM4Z4xCSnuyRwGiFpump",
-   "symbol": "PUNANI",
-   "t": 1795261368262,
-   "price": 0.002499,
-   "score": 64,
-   "rc": 1,
-   "checks": {
-    "h1": -42.5,
-    "h4": -42.5,
-    "h24": -99.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.5746298519407763
-  },
-  {
-   "addr": "BjnxH6a3D6HQz1LRPsGX5TZmW3GwstpexSNrK2utpump",
-   "symbol": "XV",
-   "t": 1795261369669,
-   "price": 0.0002513,
-   "score": 54,
-   "rc": 1,
-   "checks": {
-    "h1": -60.5,
-    "h4": -60.5,
-    "h24": -86.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.3950656585754079
-  },
-  {
-   "addr": "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump",
-   "symbol": "MAYA",
-   "t": 1795261371081,
-   "price": 0.003488,
-   "score": 37,
-   "rc": 1,
-   "checks": {
-    "h1": -4,
-    "h4": -4,
-    "h24": -100
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.9598623853211008
-  },
-  {
    "addr": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu",
    "symbol": "SBS",
    "t": 1795303078015,
@@ -534,14 +483,39 @@
    "price": 0.003031,
    "score": 21,
    "rc": 1,
+   "checks": {
+    "h1": -99.9,
+    "h4": -99.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.0006304849884526559
+  },
+  {
+   "addr": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
+   "symbol": "GROKTIMUS",
+   "t": 1795978411846,
+   "price": 0.0001491,
+   "score": 62,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+   "symbol": "STEADY",
+   "t": 1795978426016,
+   "price": 0.0006932,
+   "score": 39,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-11-29",
-  "runs": 1,
-  "checked": 53,
-  "alerts": 1,
+  "runs": 2,
+  "checked": 100,
+  "alerts": 3,
   "sent": false
  },
  "weekSent": "2026-11-22"
