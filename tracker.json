@@ -1,76 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-   "symbol": "Trader",
-   "t": 1795215018110,
-   "price": 0.0002637,
-   "score": 80,
-   "rc": 1,
-   "checks": {
-    "h1": 8.3,
-    "h4": 8.3,
-    "h24": -82.1
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.0830489192263937
-  },
-  {
-   "addr": "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump",
-   "symbol": "Singularity",
-   "t": 1795215019515,
-   "price": 0.0001544,
-   "score": 54,
-   "rc": 1,
-   "checks": {
-    "h1": -5.8,
-    "h4": -5.8,
-    "h24": 205.2
-   },
-   "flags": {
-    "sl": true,
-    "tp": true
-   },
-   "peak": 5.30181347150259
-  },
-  {
-   "addr": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
-   "symbol": "BTC",
-   "t": 1795215020918,
-   "price": 0.0008438,
-   "score": 42,
-   "rc": 1,
-   "checks": {
-    "h1": -57.5,
-    "h4": -57.5,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.4247452002844276
-  },
-  {
-   "addr": "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k",
-   "symbol": "DCTY",
-   "t": 1795215022330,
-   "price": 0.00007089,
-   "score": 22,
-   "rc": 1,
-   "checks": {
-    "h1": 286,
-    "h4": 286,
-    "h24": -63.3
-   },
-   "flags": {
-    "tp": true,
-    "sl": true
-   },
-   "peak": 3.8595006347862886
-  },
-  {
    "addr": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
    "symbol": "JENSEN",
    "t": 1795232232441,
@@ -555,7 +485,8 @@
    "rc": 1,
    "checks": {
     "h1": -9.6,
-    "h4": -9.6
+    "h4": -9.6,
+    "h24": 90.2
    },
    "flags": {
     "tp": true
@@ -571,7 +502,8 @@
    "rc": 1,
    "checks": {
     "h1": -90.9,
-    "h4": -90.9
+    "h4": -90.9,
+    "h24": -89.7
    },
    "flags": {
     "sl": true
@@ -587,7 +519,8 @@
    "rc": 1,
    "checks": {
     "h1": -38.8,
-    "h4": -38.8
+    "h4": -38.8,
+    "h24": -99.7
    },
    "flags": {
     "sl": true
@@ -613,10 +546,10 @@
  ],
  "day": {
   "date": "2026-11-28",
-  "runs": 2,
-  "checked": 95,
+  "runs": 3,
+  "checked": 152,
   "alerts": 0,
-  "sent": false
+  "sent": true
  },
  "weekSent": "2026-11-22"
 }
