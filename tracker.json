@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu",
-   "symbol": "SBS",
-   "t": 1795303078015,
-   "price": 0.0001762,
-   "score": 64,
-   "rc": 1,
-   "checks": {
-    "h1": -16.9,
-    "h4": -48.9,
-    "h24": -84
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.8308740068104428
-  },
-  {
    "addr": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
    "symbol": "PushCoin",
    "t": 1795317340113,
@@ -499,7 +482,12 @@
    "price": 0.0001491,
    "score": 62,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 6.8,
+    "h4": 6.8
+   },
+   "flags": {},
+   "peak": 1.067739771965124
   },
   {
    "addr": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
@@ -508,13 +496,18 @@
    "price": 0.0006932,
    "score": 39,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -18.5,
+    "h4": -18.5
+   },
+   "flags": {},
+   "peak": 0.8154933641084824
   }
  ],
  "day": {
   "date": "2026-11-29",
-  "runs": 2,
-  "checked": 100,
+  "runs": 3,
+  "checked": 140,
   "alerts": 3,
   "sent": false
  },
