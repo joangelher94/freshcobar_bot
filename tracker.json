@@ -1,57 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
-   "symbol": "PushCoin",
-   "t": 1795317340113,
-   "price": 0.001583,
-   "score": 77,
-   "rc": 1,
-   "checks": {
-    "h1": -36,
-    "h4": -36,
-    "h24": -99.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.9924194567277321
-  },
-  {
-   "addr": "B1oGtkaVAVZkdtWV7SXrHnFkcWC1Kd45sYpy6RYTpump",
-   "symbol": "GRAUDIA",
-   "t": 1795317341502,
-   "price": 0.0001572,
-   "score": 59,
-   "rc": 1,
-   "checks": {
-    "h1": -99.1,
-    "h4": -99.1,
-    "h24": -99.1
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.009147582697201019
-  },
-  {
-   "addr": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
-   "symbol": "STREETS",
-   "t": 1795317342882,
-   "price": 0.0007566,
-   "score": 30,
-   "rc": 31,
-   "checks": {
-    "h1": -99.8,
-    "h4": -99.8,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.002007665873645255
-  },
-  {
    "addr": "3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump",
    "symbol": "FSDV15",
    "t": 1795391226486,
@@ -487,7 +436,7 @@
     "h4": 6.8
    },
    "flags": {},
-   "peak": 1.067739771965124
+   "peak": 1.1120053655264923
   },
   {
    "addr": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
@@ -501,14 +450,14 @@
     "h4": -18.5
    },
    "flags": {},
-   "peak": 0.8154933641084824
+   "peak": 0.8381419503750721
   }
  ],
  "day": {
-  "date": "2026-11-29",
-  "runs": 3,
-  "checked": 140,
-  "alerts": 3,
+  "date": "2026-11-30",
+  "runs": 1,
+  "checked": 35,
+  "alerts": 0,
   "sent": false
  },
  "weekSent": "2026-11-22"
