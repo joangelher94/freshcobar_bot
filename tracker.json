@@ -1,57 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump",
-   "symbol": "PumpMeme",
-   "t": 1795443974642,
-   "price": 0.001447,
-   "score": 55,
-   "rc": 1,
-   "checks": {
-    "h1": -99.9,
-    "h4": -99.9,
-    "h24": -99.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.0011534208707671045
-  },
-  {
-   "addr": "Gy5BUDnpJMWRsNVKh9sRtsBGunFXKKrbroQRoydQpump",
-   "symbol": "Jesus",
-   "t": 1795484802403,
-   "price": 0.0002938,
-   "score": 85,
-   "rc": 1,
-   "checks": {
-    "h1": -99.5,
-    "h4": -99.5,
-    "h24": -99.5
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.0046289993192648055
-  },
-  {
-   "addr": "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump",
-   "symbol": "JENSEN",
-   "t": 1795484803711,
-   "price": 0.0007185,
-   "score": 32,
-   "rc": 1,
-   "checks": {
-    "h1": -41.1,
-    "h4": -41.1,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.5894224077940153
-  },
-  {
    "addr": "5JWeGmA9z6yHd5F9P6B23A8wthho8BpZuDmQv5DfLoat",
    "symbol": "Scamsem",
    "t": 1795520379986,
@@ -366,7 +315,8 @@
    "rc": 1,
    "checks": {
     "h1": -91.7,
-    "h4": -91.7
+    "h4": -91.7,
+    "h24": -93.4
    },
    "flags": {
     "sl": true
@@ -380,7 +330,14 @@
    "price": 0.0001588,
    "score": 72,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -98.8,
+    "h4": -98.8
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.012260705289672545
   },
   {
    "addr": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
@@ -389,7 +346,14 @@
    "price": 0.001258,
    "score": 49,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.7,
+    "h4": -99.7
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.003346581875993641
   },
   {
    "addr": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
@@ -398,14 +362,39 @@
    "price": 0.0006419,
    "score": 35,
    "rc": 1,
+   "checks": {
+    "h1": -99.7,
+    "h4": -99.7
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.002967751986290699
+  },
+  {
+   "addr": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
+   "symbol": "BIBBLOOP",
+   "t": 1796202136357,
+   "price": 0.0002989,
+   "score": 65,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
+   "symbol": "Appix0",
+   "t": 1796202137744,
+   "price": 0.0002808,
+   "score": 51,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "runs": 1,
-  "checked": 38,
-  "alerts": 3,
+  "checked": 46,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
