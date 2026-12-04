@@ -264,7 +264,8 @@
    "rc": 1,
    "checks": {
     "h1": -86.1,
-    "h4": -86.1
+    "h4": -86.1,
+    "h24": -99.8
    },
    "flags": {
     "sl": true
@@ -280,7 +281,8 @@
    "rc": 1,
    "checks": {
     "h1": -87.8,
-    "h4": -87.8
+    "h4": -87.8,
+    "h24": -91.4
    },
    "flags": {
     "sl": true
@@ -294,7 +296,12 @@
    "price": 0.0003898,
    "score": 67,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 35.1,
+    "h4": 35.1
+   },
+   "flags": {},
+   "peak": 1.3506926629040532
   },
   {
    "addr": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
@@ -303,7 +310,14 @@
    "price": 0.001511,
    "score": 53,
    "rc": 30,
-   "checks": {}
+   "checks": {
+    "h1": -99.9,
+    "h4": -99.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.0009232296492389146
   },
   {
    "addr": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
@@ -312,14 +326,30 @@
    "price": 0.0001898,
    "score": 46,
    "rc": 1,
+   "checks": {
+    "h1": -36.1,
+    "h4": -36.1
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.6385669125395153
+  },
+  {
+   "addr": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+   "symbol": "Suzy",
+   "t": 1796400546005,
+   "price": 0.0003301,
+   "score": 54,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-04",
-  "runs": 1,
-  "checked": 47,
-  "alerts": 3,
+  "runs": 2,
+  "checked": 95,
+  "alerts": 4,
   "sent": false
  },
  "weekSent": "2026-11-22"
