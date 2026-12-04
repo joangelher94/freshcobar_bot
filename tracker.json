@@ -1,91 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump",
-   "symbol": "NORFEATH",
-   "t": 1795649028617,
-   "price": 0.000707,
-   "score": 64,
-   "rc": 1,
-   "checks": {
-    "h1": -11.4,
-    "h4": -11.4,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.8862800565770864
-  },
-  {
-   "addr": "4VMwK3shXxsaMbiJ4qtBMMEgi63riezBSWFHfA6Vpump",
-   "symbol": "FRITZ",
-   "t": 1795670031380,
-   "price": 0.0001033,
-   "score": 68,
-   "rc": 1,
-   "checks": {
-    "h1": -98.6,
-    "h4": -98.6,
-    "h24": -98.6
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.013939980638915779
-  },
-  {
-   "addr": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
-   "symbol": "PUMPCHAN",
-   "t": 1795670032739,
-   "price": 0.001447,
-   "score": 51,
-   "rc": 1,
-   "checks": {
-    "h1": 486.5,
-    "h4": 486.5,
-    "h24": 824
-   },
-   "flags": {
-    "tp": true
-   },
-   "peak": 12.128541810642709
-  },
-  {
-   "addr": "Bnw5JRPek5JvJhzUiB9yrs2cmzt4bLeFqSRzDzSppump",
-   "symbol": "UHI",
-   "t": 1795670034084,
-   "price": 0.001047,
-   "score": 49,
-   "rc": 1,
-   "checks": {
-    "h1": 34.1,
-    "h4": 34.1,
-    "h24": -99.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.3409742120343842
-  },
-  {
-   "addr": "6HS1aeSk7osT5B1CzLp1HTRTAweFr5wurfMHS4vppump",
-   "symbol": "Grodia",
-   "t": 1795670035469,
-   "price": 0.00101,
-   "score": 34,
-   "rc": 1,
-   "checks": {
-    "h1": -99.8,
-    "h4": -99.8,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.0018841584158415842
-  },
-  {
    "addr": "4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump",
    "symbol": "VOLALITY",
    "t": 1795757872468,
@@ -321,7 +236,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.006567413850786216
+   "peak": 0.006620943459350954
   },
   {
    "addr": "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
@@ -338,7 +253,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.00823005698005698
+   "peak": 0.008796296296296297
   },
   {
    "addr": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
@@ -347,7 +262,14 @@
    "price": 0.0009228,
    "score": 51,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -86.1,
+    "h4": -86.1
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.13914174252275682
   },
   {
    "addr": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx",
@@ -356,14 +278,48 @@
    "price": 0.00008897,
    "score": 46,
    "rc": 1,
+   "checks": {
+    "h1": -87.8,
+    "h4": -87.8
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.12240080926154885
+  },
+  {
+   "addr": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "symbol": "Jesus",
+   "t": 1796368826067,
+   "price": 0.0003898,
+   "score": 67,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
+   "symbol": "Emmy",
+   "t": 1796368828634,
+   "price": 0.001511,
+   "score": 53,
+   "rc": 30,
+   "checks": {}
+  },
+  {
+   "addr": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+   "symbol": "SQI",
+   "t": 1796368830069,
+   "price": 0.0001898,
+   "score": 46,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "runs": 1,
-  "checked": 40,
-  "alerts": 2,
+  "checked": 47,
+  "alerts": 3,
   "sent": false
  },
  "weekSent": "2026-11-22"
