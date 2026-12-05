@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump",
-   "symbol": "VOLALITY",
-   "t": 1795757872468,
-   "price": 0.0001506,
-   "score": 78,
-   "rc": 1,
-   "checks": {
-    "h1": -98.6,
-    "h4": -98.6,
-    "h24": -98.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.013539176626826029
-  },
-  {
    "addr": "F5LxbqJxAMrvfxLbqPckErmqNyiPzDJMUXnX8vrhpump",
    "symbol": "KITT",
    "t": 1795793576347,
@@ -298,7 +281,8 @@
    "rc": 1,
    "checks": {
     "h1": 35.1,
-    "h4": 35.1
+    "h4": 35.1,
+    "h24": 17.9
    },
    "flags": {
     "tp": true
@@ -314,7 +298,8 @@
    "rc": 30,
    "checks": {
     "h1": -99.9,
-    "h4": -99.9
+    "h4": -99.9,
+    "h24": -99.9
    },
    "flags": {
     "sl": true
@@ -330,12 +315,13 @@
    "rc": 1,
    "checks": {
     "h1": -36.1,
-    "h4": -36.1
+    "h4": -36.1,
+    "h24": -3.2
    },
    "flags": {
     "sl": true
    },
-   "peak": 0.6385669125395153
+   "peak": 0.9683877766069546
   },
   {
    "addr": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
@@ -367,7 +353,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.006032388663967611
+   "peak": 0.0061437246963562744
   },
   {
    "addr": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
@@ -383,7 +369,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.001707250341997264
+   "peak": 0.0017222982216142271
   },
   {
    "addr": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
@@ -392,7 +378,14 @@
    "price": 0.0003131,
    "score": 79,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -66,
+    "h4": -66
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.33950814436282334
   },
   {
    "addr": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
@@ -401,15 +394,20 @@
    "price": 0.0007787,
    "score": 62,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 34.1,
+    "h4": 34.1
+   },
+   "flags": {},
+   "peak": 1.3406960318479517
   }
  ],
  "day": {
-  "date": "2026-12-04",
-  "runs": 4,
-  "checked": 203,
-  "alerts": 8,
-  "sent": true
+  "date": "2026-12-05",
+  "runs": 1,
+  "checked": 42,
+  "alerts": 0,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
