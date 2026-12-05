@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "F5LxbqJxAMrvfxLbqPckErmqNyiPzDJMUXnX8vrhpump",
-   "symbol": "KITT",
-   "t": 1795793576347,
-   "price": 0.00008815,
-   "score": 67,
-   "rc": 1,
-   "checks": {
-    "h1": -97.8,
-    "h4": -97.8,
-    "h24": -98
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.02342597844583097
-  },
-  {
    "addr": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "symbol": "MoonBoy",
    "t": 1795822875939,
@@ -285,7 +268,8 @@
     "h24": 17.9
    },
    "flags": {
-    "tp": true
+    "tp": true,
+    "sl": true
    },
    "peak": 2.004361210877373
   },
@@ -332,7 +316,8 @@
    "rc": 1,
    "checks": {
     "h1": -57.7,
-    "h4": -57.7
+    "h4": -57.7,
+    "h24": -64.1
    },
    "flags": {
     "sl": true
@@ -400,13 +385,31 @@
    },
    "flags": {},
    "peak": 1.3406960318479517
+  },
+  {
+   "addr": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
+   "symbol": "QXM",
+   "t": 1796506039695,
+   "price": 0.0001986,
+   "score": 89,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump",
+   "symbol": "P=U55Y",
+   "t": 1796506042195,
+   "price": 0.0003868,
+   "score": 45,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-05",
-  "runs": 1,
-  "checked": 42,
-  "alerts": 0,
+  "runs": 2,
+  "checked": 92,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
