@@ -336,7 +336,8 @@
     "h4": 32.2
    },
    "flags": {
-    "tp": true
+    "tp": true,
+    "sl": true
    },
    "peak": 2.050855991943605
   },
@@ -354,7 +355,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.003014477766287487
+   "peak": 0.003254912099276111
   },
   {
    "addr": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
@@ -369,13 +370,40 @@
    },
    "flags": {},
    "peak": 1.0509344082081347
+  },
+  {
+   "addr": "DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump",
+   "symbol": "PQC",
+   "t": 1796583290130,
+   "price": 0.0006064,
+   "score": 82,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+   "symbol": "NYSE",
+   "t": 1796583291448,
+   "price": 0.0001842,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+   "symbol": "QBTC",
+   "t": 1796583292766,
+   "price": 0.0001694,
+   "score": 57,
+   "rc": 30,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-06",
-  "runs": 1,
-  "checked": 45,
-  "alerts": 0,
+  "runs": 2,
+  "checked": 97,
+  "alerts": 3,
   "sent": false
  },
  "weekSent": "2026-11-22"
