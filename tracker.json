@@ -1,57 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-   "symbol": "MoonBoy",
-   "t": 1795822875939,
-   "price": 0.0004609,
-   "score": 78,
-   "rc": 1,
-   "checks": {
-    "h1": -9.6,
-    "h4": -9.6,
-    "h24": 90.2
-   },
-   "flags": {
-    "tp": true
-   },
-   "peak": 2.232588413972662
-  },
-  {
-   "addr": "Xb6V46U9hHHxiJnoAFxiEqEh59owzdt1ZL9q5zpVSoL",
-   "symbol": "Sol",
-   "t": 1795822877377,
-   "price": 0.00007283,
-   "score": 57,
-   "rc": 1,
-   "checks": {
-    "h1": -90.9,
-    "h4": -90.9,
-    "h24": -89.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.11035287656185636
-  },
-  {
-   "addr": "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump",
-   "symbol": "Fireball",
-   "t": 1795822878817,
-   "price": 0.0006471,
-   "score": 49,
-   "rc": 1,
-   "checks": {
-    "h1": -38.8,
-    "h4": -38.8,
-    "h24": -99.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.7253902024416629
-  },
-  {
    "addr": "GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump",
    "symbol": "Frogger",
    "t": 1795841940877,
@@ -333,7 +282,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.4,
-    "h4": -99.4
+    "h4": -99.4,
+    "h24": -99.4
    },
    "flags": {
     "sl": true
@@ -349,7 +299,8 @@
    "rc": 29,
    "checks": {
     "h1": -99.8,
-    "h4": -99.8
+    "h4": -99.8,
+    "h24": -99.8
    },
    "flags": {
     "sl": true
@@ -383,7 +334,9 @@
     "h1": 34.1,
     "h4": 34.1
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 1.3406960318479517
   },
   {
@@ -393,7 +346,12 @@
    "price": 0.0001986,
    "score": 89,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 32.2,
+    "h4": 32.2
+   },
+   "flags": {},
+   "peak": 1.321752265861027
   },
   {
    "addr": "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump",
@@ -402,15 +360,31 @@
    "price": 0.0003868,
    "score": 45,
    "rc": 1,
+   "checks": {
+    "h1": -99.7,
+    "h4": -99.7
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.0029705274043433294
+  },
+  {
+   "addr": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+   "symbol": "TENDIES",
+   "t": 1796524282897,
+   "price": 0.0002729,
+   "score": 53,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-05",
-  "runs": 2,
-  "checked": 92,
-  "alerts": 2,
-  "sent": false
+  "runs": 3,
+  "checked": 141,
+  "alerts": 3,
+  "sent": true
  },
  "weekSent": "2026-11-22"
 }
