@@ -368,7 +368,8 @@
    "rc": 1,
    "checks": {
     "h1": 5.1,
-    "h4": 5.1
+    "h4": 5.1,
+    "h24": -44.1
    },
    "flags": {
     "sl": true
@@ -402,7 +403,9 @@
     "h1": -20.7,
     "h4": -20.7
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 0.7931596091205212
   },
   {
@@ -426,7 +429,12 @@
    "price": 0.00008807,
    "score": 73,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 7.7,
+    "h4": 7.7
+   },
+   "flags": {},
+   "peak": 1.0770977631429544
   },
   {
    "addr": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
@@ -435,14 +443,48 @@
    "price": 0.0003131,
    "score": 58,
    "rc": 29,
+   "checks": {
+    "h1": -99.6,
+    "h4": -99.6
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.003963589907377834
+  },
+  {
+   "addr": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
+   "symbol": "MEME",
+   "t": 1796633987092,
+   "price": 0.000911,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+   "symbol": "SATINU",
+   "t": 1796633988451,
+   "price": 0.0007072,
+   "score": 54,
+   "rc": 29,
+   "checks": {}
+  },
+  {
+   "addr": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+   "symbol": "LAURA",
+   "t": 1796633989823,
+   "price": 0.004278,
+   "score": 25,
+   "rc": 33,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-06",
-  "runs": 3,
-  "checked": 149,
-  "alerts": 5,
+  "date": "2026-12-07",
+  "runs": 1,
+  "checked": 51,
+  "alerts": 3,
   "sent": false
  },
  "weekSent": "2026-11-22"
