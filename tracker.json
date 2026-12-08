@@ -385,7 +385,8 @@
    "rc": 1,
    "checks": {
     "h1": 7.7,
-    "h4": 7.7
+    "h4": 7.7,
+    "h24": -92.4
    },
    "flags": {
     "sl": true
@@ -401,7 +402,8 @@
    "rc": 29,
    "checks": {
     "h1": -99.6,
-    "h4": -99.6
+    "h4": -99.6,
+    "h24": -99.6
    },
    "flags": {
     "sl": true
@@ -455,13 +457,31 @@
     "sl": true
    },
    "peak": 0.3468910705937354
+  },
+  {
+   "addr": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
+   "symbol": "MIM",
+   "t": 1796716259575,
+   "price": 0.0003742,
+   "score": 61,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
+   "symbol": "GRINDOOR",
+   "t": 1796716260898,
+   "price": 0.0004317,
+   "score": 42,
+   "rc": 31,
+   "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-07",
-  "runs": 2,
-  "checked": 93,
-  "alerts": 3,
+  "date": "2026-12-08",
+  "runs": 1,
+  "checked": 32,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
