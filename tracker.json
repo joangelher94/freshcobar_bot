@@ -419,7 +419,8 @@
    "rc": 1,
    "checks": {
     "h1": -62.1,
-    "h4": -62.1
+    "h4": -62.1,
+    "h24": -99.8
    },
    "flags": {
     "sl": true
@@ -435,10 +436,12 @@
    "rc": 29,
    "checks": {
     "h1": 584.4,
-    "h4": 584.4
+    "h4": 584.4,
+    "h24": -65.5
    },
    "flags": {
-    "tp": true
+    "tp": true,
+    "sl": true
    },
    "peak": 6.843891402714932
   },
@@ -451,7 +454,8 @@
    "rc": 33,
    "checks": {
     "h1": -65.3,
-    "h4": -65.3
+    "h4": -65.3,
+    "h24": -100
    },
    "flags": {
     "sl": true
@@ -465,7 +469,14 @@
    "price": 0.0003742,
    "score": 61,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.6,
+    "h4": -99.6
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.00435595938001069
   },
   {
    "addr": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
@@ -474,14 +485,48 @@
    "price": 0.0004317,
    "score": 42,
    "rc": 31,
+   "checks": {
+    "h1": -41.3,
+    "h4": -41.3
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.5865184155663655
+  },
+  {
+   "addr": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
+   "symbol": "SHITCAT",
+   "t": 1796759476347,
+   "price": 0.0001141,
+   "score": 85,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+   "symbol": "NOTHING",
+   "t": 1796759477723,
+   "price": 0.0001015,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
+   "symbol": "jim",
+   "t": 1796759479049,
+   "price": 0.0001737,
+   "score": 53,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-08",
-  "runs": 1,
-  "checked": 32,
-  "alerts": 2,
+  "runs": 2,
+  "checked": 71,
+  "alerts": 5,
   "sent": false
  },
  "weekSent": "2026-11-22"
