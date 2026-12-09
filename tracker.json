@@ -1,57 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
-   "symbol": "MUUNGKEY",
-   "t": 1796123513563,
-   "price": 0.0001588,
-   "score": 72,
-   "rc": 1,
-   "checks": {
-    "h1": -98.8,
-    "h4": -98.8,
-    "h24": -98.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.012260705289672545
-  },
-  {
-   "addr": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-   "symbol": "GROKTIMUS",
-   "t": 1796123514945,
-   "price": 0.001258,
-   "score": 49,
-   "rc": 1,
-   "checks": {
-    "h1": -99.7,
-    "h4": -99.7,
-    "h24": -99.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.003346581875993641
-  },
-  {
-   "addr": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
-   "symbol": "SICLA",
-   "t": 1796123516338,
-   "price": 0.0006419,
-   "score": 35,
-   "rc": 1,
-   "checks": {
-    "h1": -99.7,
-    "h4": -99.7,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.002967751986290699
-  },
-  {
    "addr": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
    "symbol": "BIBBLOOP",
    "t": 1796202136357,
@@ -454,7 +403,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.6,
-    "h4": -99.6
+    "h4": -99.6,
+    "h24": -99.6
    },
    "flags": {
     "sl": true
@@ -470,7 +420,8 @@
    "rc": 31,
    "checks": {
     "h1": -41.3,
-    "h4": -41.3
+    "h4": -41.3,
+    "h24": -99.7
    },
    "flags": {
     "sl": true
@@ -507,7 +458,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.011960591133004926
+   "peak": 0.012758620689655173
   },
   {
    "addr": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
@@ -520,7 +471,9 @@
     "h1": -21.4,
     "h4": -21.4
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 0.7858376511226253
   },
   {
@@ -530,7 +483,14 @@
    "price": 0.0001522,
    "score": 87,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.1,
+    "h4": -99.1
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.008580814717477004
   },
   {
    "addr": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
@@ -539,15 +499,20 @@
    "price": 0.0006565,
    "score": 52,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -28.2,
+    "h4": -28.2
+   },
+   "flags": {},
+   "peak": 0.7183549124143185
   }
  ],
  "day": {
-  "date": "2026-12-08",
-  "runs": 3,
-  "checked": 119,
-  "alerts": 7,
-  "sent": true
+  "date": "2026-12-09",
+  "runs": 1,
+  "checked": 39,
+  "alerts": 0,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
