@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
-   "symbol": "MARS",
-   "t": 1796296786977,
-   "price": 0.0009228,
-   "score": 51,
-   "rc": 1,
-   "checks": {
-    "h1": -86.1,
-    "h4": -86.1,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.13914174252275682
-  },
-  {
-   "addr": "CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx",
-   "symbol": "QI",
-   "t": 1796296788299,
-   "price": 0.00008897,
-   "score": 46,
-   "rc": 1,
-   "checks": {
-    "h1": -87.8,
-    "h4": -87.8,
-    "h24": -91.4
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.12240080926154885
-  },
-  {
    "addr": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
    "symbol": "Jesus",
    "t": 1796368826067,
@@ -488,7 +454,8 @@
    "rc": 1,
    "checks": {
     "h1": 38.8,
-    "h4": 38.8
+    "h4": 38.8,
+    "h24": -23.8
    },
    "flags": {},
    "peak": 1.3878737541528239
@@ -502,7 +469,8 @@
    "rc": 1,
    "checks": {
     "h1": -38.5,
-    "h4": -38.5
+    "h4": -38.5,
+    "h24": -60
    },
    "flags": {
     "sl": true
@@ -518,7 +486,8 @@
    "rc": 33,
    "checks": {
     "h1": -99.9,
-    "h4": -99.9
+    "h4": -99.9,
+    "h24": -99.9
    },
    "flags": {
     "sl": true
@@ -532,14 +501,48 @@
    "price": 0.0003171,
    "score": 80,
    "rc": 30,
+   "checks": {
+    "h1": -99.4,
+    "h4": -99.4
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.005569221065909807
+  },
+  {
+   "addr": "q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup",
+   "symbol": "PERPUP",
+   "t": 1797003671029,
+   "price": 0.0001842,
+   "score": 72,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+   "symbol": "PUNCH",
+   "t": 1797003672365,
+   "price": 0.000294,
+   "score": 53,
+   "rc": 29,
+   "checks": {}
+  },
+  {
+   "addr": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+   "symbol": "BITPE",
+   "t": 1797003673690,
+   "price": 0.001354,
+   "score": 33,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-10",
-  "runs": 2,
-  "checked": 93,
-  "alerts": 4,
+  "date": "2026-12-11",
+  "runs": 1,
+  "checked": 44,
+  "alerts": 3,
   "sent": false
  },
  "weekSent": "2026-11-22"
