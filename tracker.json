@@ -1,58 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-   "symbol": "Jesus",
-   "t": 1796368826067,
-   "price": 0.0003898,
-   "score": 67,
-   "rc": 1,
-   "checks": {
-    "h1": 35.1,
-    "h4": 35.1,
-    "h24": 17.9
-   },
-   "flags": {
-    "tp": true,
-    "sl": true
-   },
-   "peak": 2.004361210877373
-  },
-  {
-   "addr": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
-   "symbol": "Emmy",
-   "t": 1796368828634,
-   "price": 0.001511,
-   "score": 53,
-   "rc": 30,
-   "checks": {
-    "h1": -99.9,
-    "h4": -99.9,
-    "h24": -99.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.0009232296492389146
-  },
-  {
-   "addr": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-   "symbol": "SQI",
-   "t": 1796368830069,
-   "price": 0.0001898,
-   "score": 46,
-   "rc": 1,
-   "checks": {
-    "h1": -36.1,
-    "h4": -36.1,
-    "h24": -3.2
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.9683877766069546
-  },
-  {
    "addr": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
    "symbol": "Suzy",
    "t": 1796400546005,
@@ -503,12 +451,13 @@
    "rc": 30,
    "checks": {
     "h1": -99.4,
-    "h4": -99.4
+    "h4": -99.4,
+    "h24": -99.4
    },
    "flags": {
     "sl": true
    },
-   "peak": 0.005569221065909807
+   "peak": 0.005670135603910438
   },
   {
    "addr": "q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup",
@@ -517,7 +466,14 @@
    "price": 0.0001842,
    "score": 72,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -62.9,
+    "h4": -62.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.3711183496199783
   },
   {
    "addr": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
@@ -526,7 +482,14 @@
    "price": 0.000294,
    "score": 53,
    "rc": 29,
-   "checks": {}
+   "checks": {
+    "h1": -58.3,
+    "h4": -58.3
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.4170068027210884
   },
   {
    "addr": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
@@ -535,14 +498,30 @@
    "price": 0.001354,
    "score": 33,
    "rc": 1,
+   "checks": {
+    "h1": -99.9,
+    "h4": -99.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.0010539143279172823
+  },
+  {
+   "addr": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+   "symbol": "BEAT",
+   "t": 1797061923569,
+   "price": 0.0006923,
+   "score": 54,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "runs": 1,
-  "checked": 44,
-  "alerts": 3,
+  "checked": 36,
+  "alerts": 1,
   "sent": false
  },
  "weekSent": "2026-11-22"
