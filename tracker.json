@@ -1,41 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
-   "symbol": "QXM",
-   "t": 1796506039695,
-   "price": 0.0001986,
-   "score": 89,
-   "rc": 1,
-   "checks": {
-    "h1": 32.2,
-    "h4": 32.2,
-    "h24": -99.3
-   },
-   "flags": {
-    "tp": true,
-    "sl": true
-   },
-   "peak": 2.050855991943605
-  },
-  {
-   "addr": "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump",
-   "symbol": "P=U55Y",
-   "t": 1796506042195,
-   "price": 0.0003868,
-   "score": 45,
-   "rc": 1,
-   "checks": {
-    "h1": -99.7,
-    "h4": -99.7,
-    "h24": -99.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.003254912099276111
-  },
-  {
    "addr": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
    "symbol": "TENDIES",
    "t": 1796524282897,
@@ -438,7 +403,8 @@
     "h24": 87.5
    },
    "flags": {
-    "tp": true
+    "tp": true,
+    "sl": true
    },
    "peak": 2.0034667051856134
   },
@@ -451,7 +417,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.5,
-    "h4": -99.5
+    "h4": -99.5,
+    "h24": -99.5
    },
    "flags": {
     "sl": true
@@ -465,13 +432,20 @@
    "price": 0.0002251,
    "score": 65,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.3,
+    "h4": -99.3
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.006970235450910706
   }
  ],
  "day": {
   "date": "2026-12-13",
-  "runs": 1,
-  "checked": 45,
+  "runs": 2,
+  "checked": 92,
   "alerts": 1,
   "sent": false
  },
