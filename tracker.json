@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
-   "symbol": "TENDIES",
-   "t": 1796524282897,
-   "price": 0.0002729,
-   "score": 53,
-   "rc": 1,
-   "checks": {
-    "h1": 5.1,
-    "h4": 5.1,
-    "h24": -44.1
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.0509344082081347
-  },
-  {
    "addr": "DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump",
    "symbol": "PQC",
    "t": 1796583290130,
@@ -434,18 +417,28 @@
    "rc": 1,
    "checks": {
     "h1": -99.3,
-    "h4": -99.3
+    "h4": -99.3,
+    "h24": -99.4
    },
    "flags": {
     "sl": true
    },
    "peak": 0.006970235450910706
+  },
+  {
+   "addr": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+   "symbol": "BDOG",
+   "t": 1797265773648,
+   "price": 0.0002064,
+   "score": 78,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-13",
-  "runs": 2,
-  "checked": 92,
+  "date": "2026-12-14",
+  "runs": 1,
+  "checked": 45,
   "alerts": 1,
   "sent": false
  },
