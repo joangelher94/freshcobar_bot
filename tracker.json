@@ -1,143 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump",
-   "symbol": "PQC",
-   "t": 1796583290130,
-   "price": 0.0006064,
-   "score": 82,
-   "rc": 1,
-   "checks": {
-    "h1": -99.8,
-    "h4": -99.8,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.0021685356200527705
-  },
-  {
-   "addr": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
-   "symbol": "NYSE",
-   "t": 1796583291448,
-   "price": 0.0001842,
-   "score": 75,
-   "rc": 1,
-   "checks": {
-    "h1": -20.7,
-    "h4": -20.7,
-    "h24": -99.3
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.7931596091205212
-  },
-  {
-   "addr": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
-   "symbol": "QBTC",
-   "t": 1796583292766,
-   "price": 0.0001694,
-   "score": 57,
-   "rc": 30,
-   "checks": {
-    "h1": -6.8,
-    "h4": -6.8,
-    "h24": -72.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.9321133412042503
-  },
-  {
-   "addr": "6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H",
-   "symbol": "SAT",
-   "t": 1796604362136,
-   "price": 0.00008807,
-   "score": 73,
-   "rc": 1,
-   "checks": {
-    "h1": 7.7,
-    "h4": 7.7,
-    "h24": -92.4
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.0770977631429544
-  },
-  {
-   "addr": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
-   "symbol": "WBTC",
-   "t": 1796604363602,
-   "price": 0.0003131,
-   "score": 58,
-   "rc": 29,
-   "checks": {
-    "h1": -99.6,
-    "h4": -99.6,
-    "h24": -99.6
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.003963589907377834
-  },
-  {
-   "addr": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
-   "symbol": "MEME",
-   "t": 1796633987092,
-   "price": 0.000911,
-   "score": 75,
-   "rc": 1,
-   "checks": {
-    "h1": -62.1,
-    "h4": -62.1,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.3793633369923161
-  },
-  {
-   "addr": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
-   "symbol": "SATINU",
-   "t": 1796633988451,
-   "price": 0.0007072,
-   "score": 54,
-   "rc": 29,
-   "checks": {
-    "h1": 584.4,
-    "h4": 584.4,
-    "h24": -65.5
-   },
-   "flags": {
-    "tp": true,
-    "sl": true
-   },
-   "peak": 6.843891402714932
-  },
-  {
-   "addr": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
-   "symbol": "LAURA",
-   "t": 1796633989823,
-   "price": 0.004278,
-   "score": 25,
-   "rc": 33,
-   "checks": {
-    "h1": -65.3,
-    "h4": -65.3,
-    "h24": -100
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.3468910705937354
-  },
-  {
    "addr": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
    "symbol": "MIM",
    "t": 1796716259575,
@@ -432,14 +295,48 @@
    "price": 0.0002064,
    "score": 78,
    "rc": 1,
+   "checks": {
+    "h1": -42.7,
+    "h4": -42.7
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.5731589147286822
+  },
+  {
+   "addr": "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump",
+   "symbol": "LUCI",
+   "t": 1797339349389,
+   "price": 0.0001246,
+   "score": 44,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+   "symbol": "BI",
+   "t": 1797339350788,
+   "price": 0.0001049,
+   "score": 37,
+   "rc": 10,
+   "checks": {}
+  },
+  {
+   "addr": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "symbol": "CLANKER",
+   "t": 1797339352182,
+   "price": 0.0003893,
+   "score": 31,
+   "rc": 7,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "runs": 1,
-  "checked": 45,
-  "alerts": 1,
+  "checked": 40,
+  "alerts": 3,
   "sent": false
  },
  "weekSent": "2026-11-22"
