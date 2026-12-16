@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
-   "symbol": "MIM",
-   "t": 1796716259575,
-   "price": 0.0003742,
-   "score": 61,
-   "rc": 1,
-   "checks": {
-    "h1": -99.6,
-    "h4": -99.6,
-    "h24": -99.6
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.004438802779262427
-  },
-  {
-   "addr": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
-   "symbol": "GRINDOOR",
-   "t": 1796716260898,
-   "price": 0.0004317,
-   "score": 42,
-   "rc": 31,
-   "checks": {
-    "h1": -41.3,
-    "h4": -41.3,
-    "h24": -99.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.5865184155663655
-  },
-  {
    "addr": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
    "symbol": "SHITCAT",
    "t": 1796759476347,
@@ -314,7 +280,8 @@
    "rc": 1,
    "checks": {
     "h1": -95.1,
-    "h4": -95.1
+    "h4": -95.1,
+    "h24": -95.7
    },
    "flags": {
     "sl": true
@@ -330,12 +297,13 @@
    "rc": 10,
    "checks": {
     "h1": -98.7,
-    "h4": -98.7
+    "h4": -98.7,
+    "h24": -98.6
    },
    "flags": {
     "sl": true
    },
-   "peak": 0.012983794089609152
+   "peak": 0.014308865586272639
   },
   {
    "addr": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
@@ -346,9 +314,12 @@
    "rc": 7,
    "checks": {
     "h1": -23.5,
-    "h4": -23.5
+    "h4": -23.5,
+    "h24": -78.5
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 0.7654764962753661
   },
   {
@@ -358,7 +329,14 @@
    "price": 0.000128,
    "score": 54,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 108.4,
+    "h4": 108.4
+   },
+   "flags": {
+    "tp": true
+   },
+   "peak": 2.08359375
   },
   {
    "addr": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
@@ -367,13 +345,20 @@
    "price": 0.00106,
    "score": 24,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -41.9,
+    "h4": -41.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.5811320754716981
   }
  ],
  "day": {
   "date": "2026-12-16",
-  "runs": 1,
-  "checked": 43,
+  "runs": 2,
+  "checked": 84,
   "alerts": 2,
   "sent": false
  },
