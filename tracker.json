@@ -1,57 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
-   "symbol": "SHITCAT",
-   "t": 1796759476347,
-   "price": 0.0001141,
-   "score": 85,
-   "rc": 1,
-   "checks": {
-    "h1": -98.9,
-    "h4": -98.9,
-    "h24": -98.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.010823838737949168
-  },
-  {
-   "addr": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
-   "symbol": "NOTHING",
-   "t": 1796759477723,
-   "price": 0.0001015,
-   "score": 75,
-   "rc": 1,
-   "checks": {
-    "h1": -98.8,
-    "h4": -98.8,
-    "h24": -98.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.012758620689655173
-  },
-  {
-   "addr": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
-   "symbol": "jim",
-   "t": 1796759479049,
-   "price": 0.0001737,
-   "score": 53,
-   "rc": 1,
-   "checks": {
-    "h1": -21.4,
-    "h4": -21.4,
-    "h24": -35.1
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.7858376511226253
-  },
-  {
    "addr": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
    "symbol": "DUGE",
    "t": 1796790279193,
@@ -353,13 +302,31 @@
     "sl": true
    },
    "peak": 0.5811320754716981
+  },
+  {
+   "addr": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+   "symbol": "BrokAgenC",
+   "t": 1797463599225,
+   "price": 0.0001485,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+   "symbol": "BROKBTC",
+   "t": 1797463600679,
+   "price": 0.0007212,
+   "score": 58,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-16",
-  "runs": 2,
-  "checked": 84,
-  "alerts": 2,
+  "runs": 3,
+  "checked": 139,
+  "alerts": 4,
   "sent": false
  },
  "weekSent": "2026-11-22"
