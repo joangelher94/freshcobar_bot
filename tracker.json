@@ -297,7 +297,8 @@
    "rc": 1,
    "checks": {
     "h1": -42.7,
-    "h4": -42.7
+    "h4": -42.7,
+    "h24": -87.3
    },
    "flags": {
     "sl": true
@@ -311,7 +312,14 @@
    "price": 0.0001246,
    "score": 44,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -95.1,
+    "h4": -95.1
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.049077046548956664
   },
   {
    "addr": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
@@ -320,7 +328,14 @@
    "price": 0.0001049,
    "score": 37,
    "rc": 10,
-   "checks": {}
+   "checks": {
+    "h1": -98.7,
+    "h4": -98.7
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.012983794089609152
   },
   {
    "addr": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
@@ -329,14 +344,37 @@
    "price": 0.0003893,
    "score": 31,
    "rc": 7,
+   "checks": {
+    "h1": -23.5,
+    "h4": -23.5
+   },
+   "flags": {},
+   "peak": 0.7654764962753661
+  },
+  {
+   "addr": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+   "symbol": "Achi",
+   "t": 1797401549974,
+   "price": 0.000128,
+   "score": 54,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+   "symbol": "DMR",
+   "t": 1797401551415,
+   "price": 0.00106,
+   "score": 24,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "runs": 1,
-  "checked": 40,
-  "alerts": 3,
+  "checked": 43,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
