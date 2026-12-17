@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump",
-   "symbol": "DUGE",
-   "t": 1796790279193,
-   "price": 0.0001522,
-   "score": 87,
-   "rc": 1,
-   "checks": {
-    "h1": -99.1,
-    "h4": -99.1,
-    "h24": -99.2
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.008580814717477004
-  },
-  {
-   "addr": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
-   "symbol": "UEI",
-   "t": 1796790280557,
-   "price": 0.0006565,
-   "score": 52,
-   "rc": 1,
-   "checks": {
-    "h1": -28.2,
-    "h4": -28.2,
-    "h24": -68.1
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.7183549124143185
-  },
-  {
    "addr": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
    "symbol": "TWO",
    "t": 1796888030221,
@@ -252,7 +218,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.014509056244041944
+   "peak": 0.014880838894184937
   },
   {
    "addr": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
@@ -280,7 +246,8 @@
    "rc": 1,
    "checks": {
     "h1": 108.4,
-    "h4": 108.4
+    "h4": 108.4,
+    "h24": -18.7
    },
    "flags": {
     "tp": true
@@ -296,7 +263,8 @@
    "rc": 1,
    "checks": {
     "h1": -41.9,
-    "h4": -41.9
+    "h4": -41.9,
+    "h24": -72.5
    },
    "flags": {
     "sl": true
@@ -311,12 +279,13 @@
    "score": 75,
    "rc": 1,
    "checks": {
-    "h1": -99.3
+    "h1": -99.3,
+    "h4": -99.2
    },
    "flags": {
     "sl": true
    },
-   "peak": 0.007441077441077441
+   "peak": 0.007616161616161616
   },
   {
    "addr": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
@@ -326,9 +295,12 @@
    "score": 58,
    "rc": 1,
    "checks": {
-    "h1": 3.4
+    "h1": 3.4,
+    "h4": -99.8
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 1.0343871325568499
   },
   {
@@ -338,15 +310,47 @@
    "price": 0.0007476,
    "score": 62,
    "rc": 12,
+   "checks": {
+    "h1": -2.5,
+    "h4": -2.5
+   },
+   "flags": {},
+   "peak": 0.9747191011235955
+  },
+  {
+   "addr": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
+   "symbol": "AI",
+   "t": 1797502369046,
+   "price": 0.0002225,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump",
+   "symbol": "SI",
+   "t": 1797502370393,
+   "price": 0.0001545,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
+   "symbol": "ORDOK",
+   "t": 1797502371719,
+   "price": 0.00006756,
+   "score": 68,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-16",
-  "runs": 4,
-  "checked": 188,
-  "alerts": 5,
-  "sent": true
+  "date": "2026-12-17",
+  "runs": 1,
+  "checked": 46,
+  "alerts": 3,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
