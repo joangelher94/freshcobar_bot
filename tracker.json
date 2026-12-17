@@ -333,7 +333,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.006764044943820225
+   "peak": 0.006912359550561797
   },
   {
    "addr": "5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump",
@@ -349,7 +349,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.008847896440129451
+   "peak": 0.009631067961165049
   },
   {
    "addr": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
@@ -366,13 +366,22 @@
     "sl": true
    },
    "peak": 0.42539964476021314
+  },
+  {
+   "addr": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+   "symbol": "TOYS",
+   "t": 1797540260955,
+   "price": 0.000108,
+   "score": 100,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-17",
-  "runs": 2,
-  "checked": 87,
-  "alerts": 3,
+  "runs": 3,
+  "checked": 133,
+  "alerts": 4,
   "sent": false
  },
  "weekSent": "2026-11-22"
