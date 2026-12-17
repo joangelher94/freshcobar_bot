@@ -252,7 +252,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.014308865586272639
+   "peak": 0.014509056244041944
   },
   {
    "addr": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
@@ -310,7 +310,13 @@
    "price": 0.0001485,
    "score": 75,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.3
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.007441077441077441
   },
   {
    "addr": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
@@ -319,15 +325,28 @@
    "price": 0.0007212,
    "score": 58,
    "rc": 1,
+   "checks": {
+    "h1": 3.4
+   },
+   "flags": {},
+   "peak": 1.0343871325568499
+  },
+  {
+   "addr": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+   "symbol": "ASSTRA",
+   "t": 1797477798379,
+   "price": 0.0007476,
+   "score": 62,
+   "rc": 12,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-16",
-  "runs": 3,
-  "checked": 139,
-  "alerts": 4,
-  "sent": false
+  "runs": 4,
+  "checked": 188,
+  "alerts": 5,
+  "sent": true
  },
  "weekSent": "2026-11-22"
 }
