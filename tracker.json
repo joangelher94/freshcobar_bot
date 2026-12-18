@@ -250,7 +250,8 @@
     "h24": -18.7
    },
    "flags": {
-    "tp": true
+    "tp": true,
+    "sl": true
    },
    "peak": 2.08359375
   },
@@ -377,20 +378,21 @@
    "score": 100,
    "rc": 1,
    "checks": {
-    "h1": -71.3
+    "h1": -71.3,
+    "h4": -71.1
    },
    "flags": {
     "sl": true
    },
-   "peak": 0.2873148148148148
+   "peak": 0.28944444444444445
   }
  ],
  "day": {
   "date": "2026-12-17",
-  "runs": 4,
-  "checked": 173,
+  "runs": 5,
+  "checked": 220,
   "alerts": 4,
-  "sent": false
+  "sent": true
  },
  "weekSent": "2026-11-22"
 }
