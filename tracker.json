@@ -1,55 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-   "symbol": "TWO",
-   "t": 1796888030221,
-   "price": 0.001204,
-   "score": 51,
-   "rc": 1,
-   "checks": {
-    "h1": 38.8,
-    "h4": 38.8,
-    "h24": -23.8
-   },
-   "flags": {},
-   "peak": 1.3878737541528239
-  },
-  {
-   "addr": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-   "symbol": "QEPE",
-   "t": 1796888031686,
-   "price": 0.0005261,
-   "score": 38,
-   "rc": 1,
-   "checks": {
-    "h1": -38.5,
-    "h4": -38.5,
-    "h24": -60
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.6149021098650446
-  },
-  {
-   "addr": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
-   "symbol": "HOLD",
-   "t": 1796888033156,
-   "price": 0.001662,
-   "score": 25,
-   "rc": 33,
-   "checks": {
-    "h1": -99.9,
-    "h4": -99.9,
-    "h24": -99.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.0008044524669073406
-  },
-  {
    "addr": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
    "symbol": "CLAVTOSHI",
    "t": 1796949303245,
@@ -315,7 +266,8 @@
    "rc": 12,
    "checks": {
     "h1": -2.5,
-    "h4": -2.5
+    "h4": -2.5,
+    "h24": -99.8
    },
    "flags": {
     "sl": true
@@ -385,14 +337,23 @@
     "sl": true
    },
    "peak": 0.28944444444444445
+  },
+  {
+   "addr": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
+   "symbol": "e/opt",
+   "t": 1797584422730,
+   "price": 0.0002496,
+   "score": 41,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-17",
-  "runs": 5,
-  "checked": 220,
-  "alerts": 4,
-  "sent": true
+  "date": "2026-12-18",
+  "runs": 1,
+  "checked": 40,
+  "alerts": 1,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
