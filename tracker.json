@@ -306,7 +306,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.009631067961165049
+   "peak": 0.009747572815533982
   },
   {
    "addr": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
@@ -353,14 +353,41 @@
     "h4": -16.7
    },
    "flags": {},
-   "peak": 0.8329326923076924
+   "peak": 0.8806089743589743
+  },
+  {
+   "addr": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump",
+   "symbol": "Retail",
+   "t": 1797624367794,
+   "price": 0.0001473,
+   "score": 100,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "EHVvZCYeud4GgHhG7Pw2qS8yZWFstFYLrD2JeLkQpump",
+   "symbol": "UP",
+   "t": 1797624369114,
+   "price": 0.0001078,
+   "score": 94,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump",
+   "symbol": "CLANKER",
+   "t": 1797624370427,
+   "price": 0.000122,
+   "score": 61,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-18",
-  "runs": 2,
-  "checked": 80,
-  "alerts": 1,
+  "runs": 3,
+  "checked": 122,
+  "alerts": 4,
   "sent": false
  },
  "weekSent": "2026-11-22"
