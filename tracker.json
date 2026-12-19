@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
-   "symbol": "CLAVTOSHI",
-   "t": 1796949303245,
-   "price": 0.0003171,
-   "score": 80,
-   "rc": 30,
-   "checks": {
-    "h1": -99.4,
-    "h4": -99.4,
-    "h24": -99.4
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.005670135603910438
-  },
-  {
    "addr": "q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup",
    "symbol": "PERPUP",
    "t": 1797003671029,
@@ -366,7 +349,8 @@
    "score": 100,
    "rc": 1,
    "checks": {
-    "h1": -98.9
+    "h1": -98.9,
+    "h4": -98.9
    },
    "flags": {
     "sl": true
@@ -381,7 +365,8 @@
    "score": 94,
    "rc": 1,
    "checks": {
-    "h1": -99
+    "h1": -99,
+    "h4": -99
    },
    "flags": {
     "sl": true
@@ -396,20 +381,21 @@
    "score": 61,
    "rc": 1,
    "checks": {
-    "h1": -99
+    "h1": -99,
+    "h4": -99
    },
    "flags": {
     "sl": true
    },
-   "peak": 0.010008196721311476
+   "peak": 0.010122950819672131
   }
  ],
  "day": {
   "date": "2026-12-18",
-  "runs": 4,
-  "checked": 171,
+  "runs": 5,
+  "checked": 225,
   "alerts": 4,
-  "sent": false
+  "sent": true
  },
  "weekSent": "2026-11-22"
 }
