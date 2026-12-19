@@ -1,57 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup",
-   "symbol": "PERPUP",
-   "t": 1797003671029,
-   "price": 0.0001842,
-   "score": 72,
-   "rc": 1,
-   "checks": {
-    "h1": -62.9,
-    "h4": -62.9,
-    "h24": -51
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.48968512486427795
-  },
-  {
-   "addr": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
-   "symbol": "PUNCH",
-   "t": 1797003672365,
-   "price": 0.000294,
-   "score": 53,
-   "rc": 29,
-   "checks": {
-    "h1": -58.3,
-    "h4": -58.3,
-    "h24": -78.4
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.4170068027210884
-  },
-  {
-   "addr": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
-   "symbol": "BITPE",
-   "t": 1797003673690,
-   "price": 0.001354,
-   "score": 33,
-   "rc": 1,
-   "checks": {
-    "h1": -99.9,
-    "h4": -99.9,
-    "h24": -99.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.0010539143279172823
-  },
-  {
    "addr": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
    "symbol": "BEAT",
    "t": 1797061923569,
@@ -388,7 +337,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.010606557377049181
+   "peak": 0.010639344262295082
   },
   {
    "addr": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
@@ -397,7 +346,12 @@
    "price": 0.0002541,
    "score": 45,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 28,
+    "h4": 28
+   },
+   "flags": {},
+   "peak": 1.2802046438410075
   },
   {
    "addr": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
@@ -406,14 +360,37 @@
    "price": 0.0001454,
    "score": 44,
    "rc": 1,
+   "checks": {
+    "h1": 30.5,
+    "h4": 30.5
+   },
+   "flags": {},
+   "peak": 1.3046767537826685
+  },
+  {
+   "addr": "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump",
+   "symbol": "NR",
+   "t": 1797705582587,
+   "price": 0.0001479,
+   "score": 83,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
+   "symbol": "Santa",
+   "t": 1797705583911,
+   "price": 0.0001622,
+   "score": 71,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-19",
-  "runs": 2,
-  "checked": 84,
-  "alerts": 2,
+  "runs": 3,
+  "checked": 118,
+  "alerts": 4,
   "sent": false
  },
  "weekSent": "2026-11-22"
