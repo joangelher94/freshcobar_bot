@@ -371,7 +371,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.010083487940630796
+   "peak": 0.010630797773654915
   },
   {
    "addr": "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump",
@@ -387,15 +387,15 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.010122950819672131
+   "peak": 0.010606557377049181
   }
  ],
  "day": {
-  "date": "2026-12-18",
-  "runs": 5,
-  "checked": 225,
-  "alerts": 4,
-  "sent": true
+  "date": "2026-12-19",
+  "runs": 1,
+  "checked": 46,
+  "alerts": 0,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
