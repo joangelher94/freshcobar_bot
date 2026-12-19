@@ -334,7 +334,8 @@
    "rc": 1,
    "checks": {
     "h1": -16.7,
-    "h4": -16.7
+    "h4": -16.7,
+    "h24": -99.5
    },
    "flags": {
     "sl": true
@@ -388,13 +389,31 @@
     "sl": true
    },
    "peak": 0.010606557377049181
+  },
+  {
+   "addr": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
+   "symbol": "INUTILITY",
+   "t": 1797690448343,
+   "price": 0.0002541,
+   "score": 45,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
+   "symbol": "WHOSRIGHT",
+   "t": 1797690449806,
+   "price": 0.0001454,
+   "score": 44,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-19",
-  "runs": 1,
-  "checked": 46,
-  "alerts": 0,
+  "runs": 2,
+  "checked": 84,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
