@@ -300,7 +300,8 @@
    "rc": 1,
    "checks": {
     "h1": -98.9,
-    "h4": -98.9
+    "h4": -98.9,
+    "h24": -99.2
    },
    "flags": {
     "sl": true
@@ -316,7 +317,8 @@
    "rc": 1,
    "checks": {
     "h1": -99,
-    "h4": -99
+    "h4": -99,
+    "h24": -98.9
    },
    "flags": {
     "sl": true
@@ -332,7 +334,8 @@
    "rc": 1,
    "checks": {
     "h1": -99,
-    "h4": -99
+    "h4": -99,
+    "h24": -99
    },
    "flags": {
     "sl": true
@@ -374,7 +377,13 @@
    "price": 0.0001479,
    "score": 83,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.1
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.009229208924949292
   },
   {
    "addr": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
@@ -383,14 +392,27 @@
    "price": 0.0001622,
    "score": 71,
    "rc": 1,
+   "checks": {
+    "h1": -28.2
+   },
+   "flags": {},
+   "peak": 0.718249075215783
+  },
+  {
+   "addr": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+   "symbol": "INSTAR",
+   "t": 1797716413592,
+   "price": 0.0004466,
+   "score": 52,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-19",
-  "runs": 3,
-  "checked": 118,
-  "alerts": 4,
+  "runs": 4,
+  "checked": 159,
+  "alerts": 5,
   "sent": false
  },
  "weekSent": "2026-11-22"
