@@ -333,12 +333,13 @@
    "rc": 1,
    "checks": {
     "h1": 28,
-    "h4": 28
+    "h4": 28,
+    "h24": 63.9
    },
    "flags": {
     "sl": true
    },
-   "peak": 1.408107044470681
+   "peak": 1.6391184573002755
   },
   {
    "addr": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
@@ -349,7 +350,8 @@
    "rc": 1,
    "checks": {
     "h1": 30.5,
-    "h4": 30.5
+    "h4": 30.5,
+    "h24": -68.7
    },
    "flags": {
     "sl": true
@@ -465,13 +467,22 @@
     "sl": true
    },
    "peak": 0.003592657342657343
+  },
+  {
+   "addr": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
+   "symbol": "KIN3TIQ",
+   "t": 1797780439200,
+   "price": 0.0002003,
+   "score": 69,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-20",
-  "runs": 1,
-  "checked": 42,
-  "alerts": 0,
+  "runs": 2,
+  "checked": 79,
+  "alerts": 1,
   "sent": false
  },
  "weekSent": "2026-11-22"
