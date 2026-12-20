@@ -401,7 +401,8 @@
    "rc": 1,
    "checks": {
     "h1": 67.5,
-    "h4": 91.8
+    "h4": 91.8,
+    "h24": 74.6
    },
    "flags": {
     "tp": true
@@ -470,7 +471,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.003592657342657343
+   "peak": 0.0038228438228438233
   },
   {
    "addr": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
@@ -480,9 +481,12 @@
    "score": 69,
    "rc": 1,
    "checks": {
-    "h1": -5.5
+    "h1": -5.5,
+    "h4": -49.6
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 0.9445831253120319
   },
   {
@@ -492,14 +496,36 @@
    "price": 0.0001123,
    "score": 61,
    "rc": 29,
+   "checks": {
+    "h1": -3.8
+   },
+   "flags": {},
+   "peak": 0.9617097061442563
+  },
+  {
+   "addr": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+   "symbol": "FROGBOY",
+   "t": 1797806271591,
+   "price": 0.0001488,
+   "score": 54,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
+   "symbol": "ETHCH",
+   "t": 1797806273048,
+   "price": 0.0001254,
+   "score": 53,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-20",
-  "runs": 3,
-  "checked": 122,
-  "alerts": 2,
+  "runs": 4,
+  "checked": 165,
+  "alerts": 4,
   "sent": false
  },
  "weekSent": "2026-11-22"
