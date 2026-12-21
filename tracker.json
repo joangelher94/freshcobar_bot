@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump",
-   "symbol": "PUMPBEAT",
-   "t": 1797118078689,
-   "price": 0.0002204,
-   "score": 61,
-   "rc": 1,
-   "checks": {
-    "h1": -99.5,
-    "h4": -99.5,
-    "h24": -99.5
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.005068058076225046
-  },
-  {
    "addr": "3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump",
    "symbol": "PULSE",
    "t": 1797156526412,
@@ -418,7 +401,8 @@
    "rc": 1,
    "checks": {
     "h1": -75.3,
-    "h4": -57.2
+    "h4": -57.2,
+    "h24": -99.3
    },
    "flags": {
     "sl": true
@@ -434,7 +418,8 @@
    "rc": 1,
    "checks": {
     "h1": 12.7,
-    "h4": -99.3
+    "h4": -99.3,
+    "h24": -99.3
    },
    "flags": {
     "sl": true
@@ -450,7 +435,8 @@
    "rc": 1,
    "checks": {
     "h1": -12.1,
-    "h4": 4.8
+    "h4": 4.8,
+    "h24": -57.2
    },
    "flags": {
     "sl": true
@@ -497,10 +483,11 @@
    "score": 61,
    "rc": 29,
    "checks": {
-    "h1": -3.8
+    "h1": -3.8,
+    "h4": 3.4
    },
    "flags": {},
-   "peak": 0.9617097061442563
+   "peak": 1.0338379341050756
   },
   {
    "addr": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
@@ -509,7 +496,11 @@
    "price": 0.0001488,
    "score": 54,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -9.7
+   },
+   "flags": {},
+   "peak": 0.9025537634408602
   },
   {
    "addr": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
@@ -518,14 +509,47 @@
    "price": 0.0001254,
    "score": 53,
    "rc": 1,
+   "checks": {
+    "h1": -54.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.4505582137161084
+  },
+  {
+   "addr": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
+   "symbol": "SCLAUDE",
+   "t": 1797816729364,
+   "price": 0.0004814,
+   "score": 88,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
+   "symbol": "Dariowa",
+   "t": 1797816730740,
+   "price": 0.0002293,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
+   "symbol": "MISANTHROPIC",
+   "t": 1797816732109,
+   "price": 0.000496,
+   "score": 46,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-20",
-  "runs": 4,
-  "checked": 165,
-  "alerts": 4,
+  "runs": 5,
+  "checked": 210,
+  "alerts": 7,
   "sent": false
  },
  "weekSent": "2026-11-22"
