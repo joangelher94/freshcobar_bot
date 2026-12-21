@@ -469,7 +469,8 @@
    "rc": 29,
    "checks": {
     "h1": -3.8,
-    "h4": 3.4
+    "h4": 3.4,
+    "h24": -83
    },
    "flags": {
     "sl": true
@@ -485,9 +486,12 @@
    "rc": 1,
    "checks": {
     "h1": -9.7,
-    "h4": 50.3
+    "h4": 50.3,
+    "h24": -64
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 1.5033602150537633
   },
   {
@@ -499,7 +503,8 @@
    "rc": 1,
    "checks": {
     "h1": -54.9,
-    "h4": -80.1
+    "h4": -80.1,
+    "h24": -95.4
    },
    "flags": {
     "sl": true
@@ -577,14 +582,46 @@
    "price": 0.001258,
    "score": 24,
    "rc": 1,
+   "checks": {
+    "h1": 9.4,
+    "h4": 9.4
+   },
+   "flags": {},
+   "peak": 1.0937996820349762
+  },
+  {
+   "addr": "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump",
+   "symbol": "MEMEC",
+   "t": 1797896133604,
+   "price": 0.0001332,
+   "score": 85,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump",
+   "symbol": "StonksC",
+   "t": 1797896135075,
+   "price": 0.0001126,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
+   "symbol": "CC",
+   "t": 1797896136798,
+   "price": 0.0006271,
+   "score": 56,
+   "rc": 29,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-21",
-  "runs": 2,
-  "checked": 81,
-  "alerts": 2,
+  "runs": 3,
+  "checked": 134,
+  "alerts": 5,
   "sent": false
  },
  "weekSent": "2026-11-22"
