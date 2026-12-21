@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump",
-   "symbol": "PULSE",
-   "t": 1797156526412,
-   "price": 0.0002251,
-   "score": 65,
-   "rc": 1,
-   "checks": {
-    "h1": -99.3,
-    "h4": -99.3,
-    "h24": -99.4
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.006970235450910706
-  },
-  {
    "addr": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
    "symbol": "BDOG",
    "t": 1797265773648,
@@ -469,7 +452,8 @@
    "rc": 1,
    "checks": {
     "h1": -5.5,
-    "h4": -49.6
+    "h4": -49.6,
+    "h24": -87.7
    },
    "flags": {
     "sl": true
@@ -487,7 +471,9 @@
     "h1": -3.8,
     "h4": 3.4
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 1.0338379341050756
   },
   {
@@ -547,7 +533,9 @@
     "h1": 20.9,
     "h4": 20.9
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 1.2088966419537726
   },
   {
@@ -561,7 +549,9 @@
     "h1": 60.5,
     "h4": 60.5
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 1.6054435483870968
   },
   {
@@ -571,14 +561,30 @@
    "price": 0.0005202,
    "score": 96,
    "rc": 1,
+   "checks": {
+    "h1": -43.9,
+    "h4": -43.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.5611303344867359
+  },
+  {
+   "addr": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
+   "symbol": "BANTHROPIC",
+   "t": 1797873337682,
+   "price": 0.001258,
+   "score": 24,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-21",
-  "runs": 1,
-  "checked": 44,
-  "alerts": 1,
+  "runs": 2,
+  "checked": 81,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
