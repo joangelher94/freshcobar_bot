@@ -609,7 +609,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.010177619893428063
+   "peak": 0.010825932504440498
   },
   {
    "addr": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
@@ -682,7 +682,14 @@
    "price": 0.0005049,
    "score": 80,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.7,
+    "h4": -99.7
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.002772826302238067
   },
   {
    "addr": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump",
@@ -691,14 +698,66 @@
    "price": 0.0001363,
    "score": 64,
    "rc": 1,
+   "checks": {
+    "h1": -99,
+    "h4": -99
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.010168745414526779
+  },
+  {
+   "addr": "GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump",
+   "symbol": "PILLMAS",
+   "t": 1797980181127,
+   "price": 0.0001218,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW",
+   "symbol": "KISHU",
+   "t": 1797980182476,
+   "price": 0.0001045,
+   "score": 62,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+   "symbol": "ROBO",
+   "t": 1797980183818,
+   "price": 0.0002189,
+   "score": 56,
+   "rc": 14,
+   "checks": {}
+  },
+  {
+   "addr": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+   "symbol": "SYRUP",
+   "t": 1797980185165,
+   "price": 0.00009517,
+   "score": 54,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv",
+   "symbol": "zANT",
+   "t": 1797980186510,
+   "price": 0.0002165,
+   "score": 54,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-22",
-  "runs": 2,
-  "checked": 87,
-  "alerts": 4,
+  "runs": 3,
+  "checked": 133,
+  "alerts": 9,
   "sent": false
  },
  "weekSent": "2026-11-22"
