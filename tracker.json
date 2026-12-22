@@ -571,7 +571,8 @@
    "rc": 1,
    "checks": {
     "h1": -43.9,
-    "h4": -43.9
+    "h4": -43.9,
+    "h24": -99.7
    },
    "flags": {
     "sl": true
@@ -589,7 +590,9 @@
     "h1": 9.4,
     "h4": 9.4
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 1.3402225755166932
   },
   {
@@ -606,7 +609,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.00846096096096096
+   "peak": 0.008558558558558558
   },
   {
    "addr": "4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump",
@@ -647,15 +650,38 @@
    "price": 0.0002021,
    "score": 77,
    "rc": 1,
+   "checks": {
+    "h1": -82.5,
+    "h4": -82.5
+   },
+   "flags": {},
+   "peak": 0.17461652647204354
+  },
+  {
+   "addr": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
+   "symbol": "SPILLY",
+   "t": 1797938694495,
+   "price": 0.001521,
+   "score": 74,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump",
+   "symbol": "Light",
+   "t": 1797938695871,
+   "price": 0.0001085,
+   "score": 32,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-21",
-  "runs": 4,
-  "checked": 188,
-  "alerts": 6,
-  "sent": true
+  "date": "2026-12-22",
+  "runs": 1,
+  "checked": 44,
+  "alerts": 2,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
