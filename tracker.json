@@ -560,7 +560,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.01108348134991119
+   "peak": 0.011651865008880996
   },
   {
    "addr": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
@@ -639,12 +639,13 @@
    "rc": 1,
    "checks": {
     "h1": -99.7,
-    "h4": -99.7
+    "h4": -99.7,
+    "h24": -99.6
    },
    "flags": {
     "sl": true
    },
-   "peak": 0.0032778768072885722
+   "peak": 0.004262230144583086
   },
   {
    "addr": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump",
@@ -655,7 +656,8 @@
    "rc": 1,
    "checks": {
     "h1": -99,
-    "h4": -99
+    "h4": -99,
+    "h24": -99
    },
    "flags": {
     "sl": true
@@ -722,7 +724,8 @@
     "h4": 170.4
    },
    "flags": {
-    "tp": true
+    "tp": true,
+    "sl": true
    },
    "peak": 2.703583061889251
   },
@@ -756,7 +759,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.0062875536480686695
+   "peak": 0.0067328326180257515
   },
   {
    "addr": "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump",
@@ -797,7 +800,12 @@
    "price": 0.00009677,
    "score": 68,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -55.7,
+    "h4": -55.7
+   },
+   "flags": {},
+   "peak": 0.4430091970652062
   },
   {
    "addr": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump",
@@ -825,13 +833,49 @@
    "score": 42,
    "rc": 1,
    "checks": {}
+  },
+  {
+   "addr": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump",
+   "symbol": "ELONIUS",
+   "t": 1798062055581,
+   "price": 0.0002579,
+   "score": 86,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump",
+   "symbol": "Assthropic",
+   "t": 1798062056912,
+   "price": 0.0001825,
+   "score": 73,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump",
+   "symbol": "Monkey",
+   "t": 1798062058296,
+   "price": 0.0001235,
+   "score": 61,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump",
+   "symbol": "Elephantidae",
+   "t": 1798062059621,
+   "price": 0.0001315,
+   "score": 58,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-23",
-  "runs": 2,
-  "checked": 87,
-  "alerts": 5,
+  "runs": 3,
+  "checked": 135,
+  "alerts": 9,
   "sent": false
  },
  "weekSent": "2026-11-22"
