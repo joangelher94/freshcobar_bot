@@ -588,7 +588,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.2,
-    "h4": -99.2
+    "h4": -99.2,
+    "h24": -99.1
    },
    "flags": {
     "sl": true
@@ -604,7 +605,8 @@
    "rc": 1,
    "checks": {
     "h1": -99,
-    "h4": -99
+    "h4": -99,
+    "h24": -98.9
    },
    "flags": {
     "sl": true
@@ -620,7 +622,8 @@
    "rc": 29,
    "checks": {
     "h1": -99.8,
-    "h4": -99.8
+    "h4": -99.8,
+    "h24": -99.8
    },
    "flags": {
     "sl": true
@@ -689,7 +692,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.002772826302238067
+   "peak": 0.0028520499108734406
   },
   {
    "addr": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump",
@@ -705,7 +708,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.010168745414526779
+   "peak": 0.01041085840058694
   },
   {
    "addr": "GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump",
@@ -714,7 +717,14 @@
    "price": 0.0001218,
    "score": 75,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.1,
+    "h4": -99.1
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.00925287356321839
   },
   {
    "addr": "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW",
@@ -723,7 +733,14 @@
    "price": 0.0001045,
    "score": 62,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -88.1,
+    "h4": -88.1
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.11923444976076554
   },
   {
    "addr": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
@@ -732,7 +749,12 @@
    "price": 0.0002189,
    "score": 56,
    "rc": 14,
-   "checks": {}
+   "checks": {
+    "h1": 63.8,
+    "h4": 63.8
+   },
+   "flags": {},
+   "peak": 1.637734125171311
   },
   {
    "addr": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
@@ -741,7 +763,14 @@
    "price": 0.00009517,
    "score": 54,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 170.4,
+    "h4": 170.4
+   },
+   "flags": {
+    "tp": true
+   },
+   "peak": 2.703583061889251
   },
   {
    "addr": "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv",
@@ -750,15 +779,40 @@
    "price": 0.0002165,
    "score": 54,
    "rc": 1,
+   "checks": {
+    "h1": -38.5,
+    "h4": -38.5
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.615242494226328
+  },
+  {
+   "addr": "HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump",
+   "symbol": "ZECC",
+   "t": 1797994801130,
+   "price": 0.0001864,
+   "score": 71,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump",
+   "symbol": "Goonman",
+   "t": 1797994802470,
+   "price": 0.00009567,
+   "score": 61,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-22",
-  "runs": 3,
-  "checked": 133,
-  "alerts": 9,
-  "sent": false
+  "runs": 4,
+  "checked": 175,
+  "alerts": 11,
+  "sent": true
  },
  "weekSent": "2026-11-22"
 }
