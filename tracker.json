@@ -639,7 +639,8 @@
    "rc": 1,
    "checks": {
     "h1": -82.5,
-    "h4": -82.5
+    "h4": -82.5,
+    "h24": -98.1
    },
    "flags": {
     "sl": true
@@ -692,7 +693,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.0028520499108734406
+   "peak": 0.0028995840760546645
   },
   {
    "addr": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump",
@@ -724,7 +725,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.00925287356321839
+   "peak": 0.009269293924466336
   },
   {
    "addr": "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW",
@@ -795,7 +796,14 @@
    "price": 0.0001864,
    "score": 71,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.4,
+    "h4": -99.4
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.0062875536480686695
   },
   {
    "addr": "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump",
@@ -804,15 +812,31 @@
    "price": 0.00009567,
    "score": 61,
    "rc": 1,
+   "checks": {
+    "h1": -53,
+    "h4": -53
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.46963520434828054
+  },
+  {
+   "addr": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
+   "symbol": "BTCC",
+   "t": 1798018697326,
+   "price": 0.0003236,
+   "score": 79,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-22",
-  "runs": 4,
-  "checked": 175,
-  "alerts": 11,
-  "sent": true
+  "date": "2026-12-23",
+  "runs": 1,
+  "checked": 44,
+  "alerts": 1,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
