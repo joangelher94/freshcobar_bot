@@ -775,7 +775,8 @@
    "rc": 1,
    "checks": {
     "h1": -55.7,
-    "h4": -55.7
+    "h4": -55.7,
+    "h24": -66
    },
    "flags": {
     "sl": true
@@ -791,7 +792,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.5,
-    "h4": -99.5
+    "h4": -99.5,
+    "h24": -99.5
    },
    "flags": {
     "sl": true
@@ -807,7 +809,8 @@
    "rc": 1,
    "checks": {
     "h1": -14,
-    "h4": -14
+    "h4": -14,
+    "h24": -22.1
    },
    "flags": {},
    "peak": 1.1734902763561923
@@ -821,7 +824,8 @@
    "rc": 1,
    "checks": {
     "h1": -54.4,
-    "h4": -54.4
+    "h4": -54.4,
+    "h24": -78.6
    },
    "flags": {
     "sl": true
@@ -891,13 +895,31 @@
     "sl": true
    },
    "peak": 0.010737642585551332
+  },
+  {
+   "addr": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
+   "symbol": "Ultron",
+   "t": 1798145391127,
+   "price": 0.0001799,
+   "score": 53,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+   "symbol": "ZECT",
+   "t": 1798145392602,
+   "price": 0.0002775,
+   "score": 41,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-24",
-  "runs": 2,
-  "checked": 83,
-  "alerts": 0,
+  "runs": 3,
+  "checked": 130,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
