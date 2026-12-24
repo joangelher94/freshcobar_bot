@@ -1,41 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-   "symbol": "Achi",
-   "t": 1797401549974,
-   "price": 0.000128,
-   "score": 54,
-   "rc": 1,
-   "checks": {
-    "h1": 108.4,
-    "h4": 108.4,
-    "h24": -18.7
-   },
-   "flags": {
-    "tp": true,
-    "sl": true
-   },
-   "peak": 2.08359375
-  },
-  {
-   "addr": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
-   "symbol": "DMR",
-   "t": 1797401551415,
-   "price": 0.00106,
-   "score": 24,
-   "rc": 1,
-   "checks": {
-    "h1": -41.9,
-    "h4": -41.9,
-    "h24": -72.5
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.5811320754716981
-  },
-  {
    "addr": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
    "symbol": "BrokAgenC",
    "t": 1797463599225,
@@ -628,7 +593,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.38755760368663594
+   "peak": 0.38995391705069127
   },
   {
    "addr": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
@@ -759,7 +724,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.4,
-    "h4": -99.4
+    "h4": -99.4,
+    "h24": -99.3
    },
    "flags": {
     "sl": true
@@ -775,7 +741,8 @@
    "rc": 1,
    "checks": {
     "h1": -53,
-    "h4": -53
+    "h4": -53,
+    "h24": -82.8
    },
    "flags": {
     "sl": true
@@ -796,7 +763,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.0038875154511742896
+   "peak": 0.0041409147095179235
   },
   {
    "addr": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE",
@@ -812,7 +779,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.4430091970652062
+   "peak": 0.7800971375426269
   },
   {
    "addr": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump",
@@ -828,7 +795,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.005176316935132781
+   "peak": 0.005376578145407053
   },
   {
    "addr": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
@@ -842,7 +809,7 @@
     "h4": -14
    },
    "flags": {},
-   "peak": 0.86028659160696
+   "peak": 0.890992835209826
   },
   {
    "addr": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
@@ -871,7 +838,9 @@
     "h1": 42,
     "h4": 42
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 1.4195424583171774
   },
   {
@@ -924,10 +893,10 @@
   }
  ],
  "day": {
-  "date": "2026-12-23",
-  "runs": 4,
-  "checked": 182,
-  "alerts": 9,
+  "date": "2026-12-24",
+  "runs": 1,
+  "checked": 42,
+  "alerts": 0,
   "sent": false
  },
  "weekSent": "2026-11-22"
