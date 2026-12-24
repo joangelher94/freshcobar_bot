@@ -758,7 +758,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.6,
-    "h4": -99.6
+    "h4": -99.6,
+    "h24": -99.6
    },
    "flags": {
     "sl": true
@@ -809,7 +810,7 @@
     "h4": -14
    },
    "flags": {},
-   "peak": 0.890992835209826
+   "peak": 1.1734902763561923
   },
   {
    "addr": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
@@ -873,7 +874,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.01071255060728745
+   "peak": 0.010817813765182187
   },
   {
    "addr": "E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump",
@@ -894,8 +895,8 @@
  ],
  "day": {
   "date": "2026-12-24",
-  "runs": 1,
-  "checked": 42,
+  "runs": 2,
+  "checked": 83,
   "alerts": 0,
   "sent": false
  },
