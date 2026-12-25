@@ -872,7 +872,7 @@
     "h4": -18.8
    },
    "flags": {},
-   "peak": 0.8124476695506558
+   "peak": 1.3206809935807984
   },
   {
    "addr": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
@@ -888,14 +888,41 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.31917545541706616
+   "peak": 0.5009587727708533
+  },
+  {
+   "addr": "C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump",
+   "symbol": "JELLYINU",
+   "t": 1798229683658,
+   "price": 0.0001032,
+   "score": 100,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+   "symbol": "wobbles",
+   "t": 1798229685088,
+   "price": 0.0001073,
+   "score": 75,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
+   "symbol": "GOAT",
+   "t": 1798229687668,
+   "price": 0.0002824,
+   "score": 67,
+   "rc": 29,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-25",
-  "runs": 2,
-  "checked": 68,
-  "alerts": 2,
+  "runs": 3,
+  "checked": 107,
+  "alerts": 5,
   "sent": false
  },
  "weekSent": "2026-11-22"
