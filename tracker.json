@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
-   "symbol": "TOYS",
-   "t": 1797540260955,
-   "price": 0.000108,
-   "score": 100,
-   "rc": 1,
-   "checks": {
-    "h1": -71.3,
-    "h4": -71.1,
-    "h24": -98.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.777777777777778
-  },
-  {
    "addr": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
    "symbol": "e/opt",
    "t": 1797584422730,
@@ -807,7 +790,8 @@
    "rc": 1,
    "checks": {
     "h1": -46.3,
-    "h4": -46.3
+    "h4": -46.3,
+    "h24": -60.1
    },
    "flags": {
     "sl": true
@@ -823,7 +807,8 @@
    "rc": 1,
    "checks": {
     "h1": 11,
-    "h4": 11
+    "h4": 11,
+    "h24": -28.9
    },
    "flags": {},
    "peak": 1.3048648648648649
@@ -897,7 +882,13 @@
    "price": 0.0001032,
    "score": 100,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -98.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.011472868217054264
   },
   {
    "addr": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
@@ -906,7 +897,11 @@
    "price": 0.0001073,
    "score": 75,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -11
+   },
+   "flags": {},
+   "peak": 0.8898415657036346
   },
   {
    "addr": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
@@ -915,13 +910,17 @@
    "price": 0.0002824,
    "score": 67,
    "rc": 29,
-   "checks": {}
+   "checks": {
+    "h1": -10.3
+   },
+   "flags": {},
+   "peak": 0.8973087818696884
   }
  ],
  "day": {
   "date": "2026-12-25",
-  "runs": 3,
-  "checked": 107,
+  "runs": 4,
+  "checked": 147,
   "alerts": 5,
   "sent": false
  },
