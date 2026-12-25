@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-   "symbol": "ASSTRA",
-   "t": 1797477798379,
-   "price": 0.0007476,
-   "score": 62,
-   "rc": 12,
-   "checks": {
-    "h1": -2.5,
-    "h4": -2.5,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.9747191011235955
-  },
-  {
    "addr": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
    "symbol": "AI",
    "t": 1797502369046,
@@ -847,7 +830,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.010817813765182187
+   "peak": 0.012283400809716601
   },
   {
    "addr": "E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump",
@@ -894,7 +877,7 @@
     "h4": 11
    },
    "flags": {},
-   "peak": 1.1102702702702703
+   "peak": 1.3048648648648649
   },
   {
    "addr": "5bJb9LTTogDd9HATCypShSpb9QeL24hyb7XQ8ZVLpump",
@@ -903,7 +886,14 @@
    "price": 0.00005932,
    "score": 77,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -43.4,
+    "h4": -43.4
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.5660822656776804
   },
   {
    "addr": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
@@ -912,14 +902,39 @@
    "price": 0.0001378,
    "score": 58,
    "rc": 29,
+   "checks": {
+    "h1": -98.9,
+    "h4": -98.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.010812772133526851
+  },
+  {
+   "addr": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "symbol": "SANT",
+   "t": 1798182636455,
+   "price": 0.0003583,
+   "score": 100,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+   "symbol": "2099",
+   "t": 1798182638924,
+   "price": 0.0002086,
+   "score": 53,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-24",
-  "runs": 4,
-  "checked": 176,
-  "alerts": 4,
+  "date": "2026-12-25",
+  "runs": 1,
+  "checked": 36,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
