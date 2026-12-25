@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
-   "symbol": "BrokAgenC",
-   "t": 1797463599225,
-   "price": 0.0001485,
-   "score": 75,
-   "rc": 1,
-   "checks": {
-    "h1": -99.3,
-    "h4": -99.2,
-    "h24": -99.2
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.007616161616161616
-  },
-  {
-   "addr": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
-   "symbol": "BROKBTC",
-   "t": 1797463600679,
-   "price": 0.0007212,
-   "score": 58,
-   "rc": 1,
-   "checks": {
-    "h1": 3.4,
-    "h4": -99.8,
-    "h24": -99.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.0343871325568499
-  },
-  {
    "addr": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
    "symbol": "ASSTRA",
    "t": 1797477798379,
@@ -841,7 +807,8 @@
    "rc": 1,
    "checks": {
     "h1": 42,
-    "h4": 42
+    "h4": 42,
+    "h24": -99.5
    },
    "flags": {
     "sl": true
@@ -857,7 +824,8 @@
    "rc": 1,
    "checks": {
     "h1": -81.1,
-    "h4": -81.1
+    "h4": -81.1,
+    "h24": -99.3
    },
    "flags": {
     "sl": true
@@ -873,7 +841,8 @@
    "rc": 1,
    "checks": {
     "h1": -98.9,
-    "h4": -98.9
+    "h4": -98.9,
+    "h24": -98.9
    },
    "flags": {
     "sl": true
@@ -889,7 +858,8 @@
    "rc": 1,
    "checks": {
     "h1": -98.9,
-    "h4": -98.9
+    "h4": -98.9,
+    "h24": -98.9
    },
    "flags": {
     "sl": true
@@ -903,7 +873,14 @@
    "price": 0.0001799,
    "score": 53,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -46.3,
+    "h4": -46.3
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.5369093941078377
   },
   {
    "addr": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
@@ -912,14 +889,37 @@
    "price": 0.0002775,
    "score": 41,
    "rc": 1,
+   "checks": {
+    "h1": 11,
+    "h4": 11
+   },
+   "flags": {},
+   "peak": 1.1102702702702703
+  },
+  {
+   "addr": "5bJb9LTTogDd9HATCypShSpb9QeL24hyb7XQ8ZVLpump",
+   "symbol": "KEKIUS",
+   "t": 1798159997635,
+   "price": 0.00005932,
+   "score": 77,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
+   "symbol": "JellyJelly",
+   "t": 1798159999058,
+   "price": 0.0001378,
+   "score": 58,
+   "rc": 29,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-24",
-  "runs": 3,
-  "checked": 130,
-  "alerts": 2,
+  "runs": 4,
+  "checked": 176,
+  "alerts": 4,
   "sent": false
  },
  "weekSent": "2026-11-22"
