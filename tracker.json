@@ -1,57 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump",
-   "symbol": "Retail",
-   "t": 1797624367794,
-   "price": 0.0001473,
-   "score": 100,
-   "rc": 1,
-   "checks": {
-    "h1": -98.9,
-    "h4": -98.9,
-    "h24": -99.2
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.010794297352342158
-  },
-  {
-   "addr": "EHVvZCYeud4GgHhG7Pw2qS8yZWFstFYLrD2JeLkQpump",
-   "symbol": "UP",
-   "t": 1797624369114,
-   "price": 0.0001078,
-   "score": 94,
-   "rc": 1,
-   "checks": {
-    "h1": -99,
-    "h4": -99,
-    "h24": -98.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.010630797773654915
-  },
-  {
-   "addr": "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump",
-   "symbol": "CLANKER",
-   "t": 1797624370427,
-   "price": 0.000122,
-   "score": 61,
-   "rc": 1,
-   "checks": {
-    "h1": -99,
-    "h4": -99,
-    "h24": -99
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.010639344262295082
-  },
-  {
    "addr": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
    "symbol": "INUTILITY",
    "t": 1797690448343,
@@ -875,7 +824,8 @@
    "rc": 1,
    "checks": {
     "h1": -98.9,
-    "h4": -98.9
+    "h4": -98.9,
+    "h24": -98.9
    },
    "flags": {
     "sl": true
@@ -891,7 +841,8 @@
    "rc": 1,
    "checks": {
     "h1": -11,
-    "h4": -98.6
+    "h4": -98.6,
+    "h24": -98.7
    },
    "flags": {
     "sl": true
@@ -907,7 +858,8 @@
    "rc": 29,
    "checks": {
     "h1": -10.3,
-    "h4": -31.4
+    "h4": -31.4,
+    "h24": -66
    },
    "flags": {
     "sl": true
@@ -928,7 +880,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.0029422423556058888
+   "peak": 0.0029467723669309174
   },
   {
    "addr": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
@@ -969,14 +921,27 @@
    "price": 0.0001212,
    "score": 35,
    "rc": 1,
+   "checks": {
+    "h1": -19.9
+   },
+   "flags": {},
+   "peak": 0.8007425742574257
+  },
+  {
+   "addr": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
+   "symbol": "ZANT",
+   "t": 1798317157767,
+   "price": 0.0004777,
+   "score": 56,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-26",
-  "runs": 2,
-  "checked": 75,
-  "alerts": 2,
+  "runs": 3,
+  "checked": 115,
+  "alerts": 3,
   "sent": false
  },
  "weekSent": "2026-11-22"
