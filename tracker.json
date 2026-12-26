@@ -928,7 +928,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.002776896942242356
+   "peak": 0.0029422423556058888
   },
   {
    "addr": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
@@ -941,7 +941,9 @@
     "h1": -28.7,
     "h4": -28.7
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 0.7125786834524699
   },
   {
@@ -951,14 +953,30 @@
    "price": 0.0002174,
    "score": 51,
    "rc": 1,
+   "checks": {
+    "h1": -50.6,
+    "h4": -50.6
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.49356025758969646
+  },
+  {
+   "addr": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump",
+   "symbol": "Pyon",
+   "t": 1798304092751,
+   "price": 0.0001212,
+   "score": 35,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-26",
-  "runs": 1,
-  "checked": 35,
-  "alerts": 1,
+  "runs": 2,
+  "checked": 75,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
