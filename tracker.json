@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
-   "symbol": "e/opt",
-   "t": 1797584422730,
-   "price": 0.0002496,
-   "score": 41,
-   "rc": 1,
-   "checks": {
-    "h1": -16.7,
-    "h4": -16.7,
-    "h24": -99.5
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.8806089743589743
-  },
-  {
    "addr": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump",
    "symbol": "Retail",
    "t": 1797624367794,
@@ -858,7 +841,8 @@
    "rc": 1,
    "checks": {
     "h1": -18.8,
-    "h4": -18.8
+    "h4": -18.8,
+    "h24": -99.5
    },
    "flags": {
     "sl": true
@@ -874,7 +858,8 @@
    "rc": 1,
    "checks": {
     "h1": -68.1,
-    "h4": -68.1
+    "h4": -68.1,
+    "h24": -87.3
    },
    "flags": {
     "sl": true
@@ -936,7 +921,14 @@
    "price": 0.0004415,
    "score": 54,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.7,
+    "h4": -99.7
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.002776896942242356
   },
   {
    "addr": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
@@ -945,15 +937,29 @@
    "price": 0.00009373,
    "score": 45,
    "rc": 1,
+   "checks": {
+    "h1": -28.7,
+    "h4": -28.7
+   },
+   "flags": {},
+   "peak": 0.7125786834524699
+  },
+  {
+   "addr": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+   "symbol": "Freenet",
+   "t": 1798284036848,
+   "price": 0.0002174,
+   "score": 51,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-25",
-  "runs": 5,
-  "checked": 185,
-  "alerts": 7,
-  "sent": true
+  "date": "2026-12-26",
+  "runs": 1,
+  "checked": 35,
+  "alerts": 1,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
