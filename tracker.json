@@ -875,7 +875,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.7,
-    "h4": -99.7
+    "h4": -99.7,
+    "h24": -99.7
    },
    "flags": {
     "sl": true
@@ -891,7 +892,8 @@
    "rc": 1,
    "checks": {
     "h1": -28.7,
-    "h4": -28.7
+    "h4": -28.7,
+    "h24": -86
    },
    "flags": {
     "sl": true
@@ -1008,7 +1010,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.007917737789203086
+   "peak": 0.008001285347043701
   },
   {
    "addr": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
@@ -1017,15 +1019,22 @@
    "price": 0.0002549,
    "score": 54,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.4,
+    "h4": -99.4
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.0058061985092193015
   }
  ],
  "day": {
-  "date": "2026-12-26",
-  "runs": 5,
-  "checked": 201,
-  "alerts": 8,
-  "sent": true
+  "date": "2026-12-27",
+  "runs": 1,
+  "checked": 34,
+  "alerts": 0,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
