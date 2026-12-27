@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump",
-   "symbol": "NR",
-   "t": 1797705582587,
-   "price": 0.0001479,
-   "score": 83,
-   "rc": 1,
-   "checks": {
-    "h1": -99.1,
-    "h4": -99.1,
-    "h24": -99.1
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.009344151453684923
-  },
-  {
-   "addr": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
-   "symbol": "Santa",
-   "t": 1797705583911,
-   "price": 0.0001622,
-   "score": 71,
-   "rc": 1,
-   "checks": {
-    "h1": -28.2,
-    "h4": -24.8,
-    "h24": -74.4
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.752157829839704
-  },
-  {
    "addr": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
    "symbol": "INSTAR",
    "t": 1797716413592,
@@ -909,7 +875,8 @@
    "rc": 1,
    "checks": {
     "h1": 60.7,
-    "h4": -61.7
+    "h4": -61.7,
+    "h24": -99.7
    },
    "flags": {
     "sl": true
@@ -930,7 +897,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.014187866927592956
+   "peak": 0.014383561643835615
   },
   {
    "addr": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
@@ -1003,7 +970,14 @@
    "price": 0.000124,
    "score": 74,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -98.9,
+    "h4": -98.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.010564516129032257
   },
   {
    "addr": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
@@ -1012,14 +986,30 @@
    "price": 0.0001082,
    "score": 35,
    "rc": 1,
+   "checks": {
+    "h1": 123.4,
+    "h4": 123.4
+   },
+   "flags": {
+    "tp": true
+   },
+   "peak": 2.2338262476894637
+  },
+  {
+   "addr": "CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4",
+   "symbol": "minecat",
+   "t": 1798407002243,
+   "price": 0.0001328,
+   "score": 48,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-27",
-  "runs": 2,
-  "checked": 72,
-  "alerts": 2,
+  "runs": 3,
+  "checked": 115,
+  "alerts": 3,
   "sent": false
  },
  "weekSent": "2026-11-22"
