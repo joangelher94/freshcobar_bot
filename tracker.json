@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
-   "symbol": "INUTILITY",
-   "t": 1797690448343,
-   "price": 0.0002541,
-   "score": 45,
-   "rc": 1,
-   "checks": {
-    "h1": 28,
-    "h4": 28,
-    "h24": 63.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.6391184573002755
-  },
-  {
-   "addr": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
-   "symbol": "WHOSRIGHT",
-   "t": 1797690449806,
-   "price": 0.0001454,
-   "score": 44,
-   "rc": 1,
-   "checks": {
-    "h1": 30.5,
-    "h4": 30.5,
-    "h24": -68.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.3046767537826685
-  },
-  {
    "addr": "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump",
    "symbol": "NR",
    "t": 1797705582587,
@@ -881,7 +847,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.0029467723669309174
+   "peak": 0.003016987542468856
   },
   {
    "addr": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
@@ -909,7 +875,8 @@
    "rc": 1,
    "checks": {
     "h1": -50.6,
-    "h4": -50.6
+    "h4": -50.6,
+    "h24": -52.5
    },
    "flags": {
     "sl": true
@@ -925,7 +892,8 @@
    "rc": 1,
    "checks": {
     "h1": -19.9,
-    "h4": -47.1
+    "h4": -47.1,
+    "h24": -34.3
    },
    "flags": {
     "sl": true
@@ -1010,7 +978,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.008001285347043701
+   "peak": 0.008039845758354756
   },
   {
    "addr": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
@@ -1027,13 +995,31 @@
     "sl": true
    },
    "peak": 0.0058061985092193015
+  },
+  {
+   "addr": "DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump",
+   "symbol": "clark",
+   "t": 1798392033074,
+   "price": 0.000124,
+   "score": 74,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
+   "symbol": "TESTNET",
+   "t": 1798392034539,
+   "price": 0.0001082,
+   "score": 35,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-27",
-  "runs": 1,
-  "checked": 34,
-  "alerts": 0,
+  "runs": 2,
+  "checked": 72,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
