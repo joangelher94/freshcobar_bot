@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump",
-   "symbol": "Claudn't",
-   "t": 1797738722103,
-   "price": 0.0003432,
-   "score": 77,
-   "rc": 1,
-   "checks": {
-    "h1": -99.6,
-    "h4": -99.6,
-    "h24": -99.6
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.0038228438228438233
-  },
-  {
    "addr": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
    "symbol": "KIN3TIQ",
    "t": 1797780439200,
@@ -892,7 +875,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.4,
-    "h4": -99.4
+    "h4": -99.4,
+    "h24": -99.5
    },
    "flags": {
     "sl": true
@@ -939,16 +923,46 @@
    "score": 48,
    "rc": 1,
    "checks": {
-    "h1": -17.1
+    "h1": -17.1,
+    "h4": -67.8
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 0.829066265060241
+  },
+  {
+   "addr": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
+   "symbol": "RUSHMINE",
+   "t": 1798447046722,
+   "price": 0.0006125,
+   "score": 58,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
+   "symbol": "CLAVICULAR",
+   "t": 1798447048170,
+   "price": 0.0008955,
+   "score": 54,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+   "symbol": "2027",
+   "t": 1798447049611,
+   "price": 0.0002967,
+   "score": 53,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-27",
-  "runs": 4,
-  "checked": 152,
+  "date": "2026-12-28",
+  "runs": 1,
+  "checked": 38,
   "alerts": 3,
   "sent": false
  },
