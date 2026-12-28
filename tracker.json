@@ -1,74 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-   "symbol": "INSTAR",
-   "t": 1797716413592,
-   "price": 0.0004466,
-   "score": 52,
-   "rc": 1,
-   "checks": {
-    "h1": 67.5,
-    "h4": 91.8,
-    "h24": 74.6
-   },
-   "flags": {
-    "tp": true
-   },
-   "peak": 2.339901477832512
-  },
-  {
-   "addr": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
-   "symbol": "CA",
-   "t": 1797724786585,
-   "price": 0.0001652,
-   "score": 87,
-   "rc": 1,
-   "checks": {
-    "h1": -75.3,
-    "h4": -57.2,
-    "h24": -99.3
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.4283292978208232
-  },
-  {
-   "addr": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-   "symbol": "DECLAUDE",
-   "t": 1797724787903,
-   "price": 0.0002203,
-   "score": 59,
-   "rc": 1,
-   "checks": {
-    "h1": 12.7,
-    "h4": -99.3,
-    "h24": -99.3
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.1266454834316841
-  },
-  {
-   "addr": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
-   "symbol": "OSTR",
-   "t": 1797724789225,
-   "price": 0.0001987,
-   "score": 55,
-   "rc": 1,
-   "checks": {
-    "h1": -12.1,
-    "h4": 4.8,
-    "h24": -57.2
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.0483140412682435
-  },
-  {
    "addr": "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump",
    "symbol": "Claudn't",
    "t": 1797738722103,
@@ -892,7 +824,8 @@
    "rc": 1,
    "checks": {
     "h1": -98.6,
-    "h4": -98.6
+    "h4": -98.6,
+    "h24": -98.6
    },
    "flags": {
     "sl": true
@@ -908,7 +841,8 @@
    "rc": 1,
    "checks": {
     "h1": -89.2,
-    "h4": -89.2
+    "h4": -89.2,
+    "h24": -99.9
    },
    "flags": {
     "sl": true
@@ -924,7 +858,8 @@
    "rc": 1,
    "checks": {
     "h1": -67.2,
-    "h4": -67.2
+    "h4": -67.2,
+    "h24": -99
    },
    "flags": {
     "sl": true
@@ -940,7 +875,8 @@
    "rc": 1,
    "checks": {
     "h1": -99.2,
-    "h4": -99.2
+    "h4": -99.2,
+    "h24": -99.2
    },
    "flags": {
     "sl": true
@@ -1002,13 +938,17 @@
    "price": 0.0001328,
    "score": 48,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -17.1
+   },
+   "flags": {},
+   "peak": 0.829066265060241
   }
  ],
  "day": {
   "date": "2026-12-27",
-  "runs": 3,
-  "checked": 115,
+  "runs": 4,
+  "checked": 152,
   "alerts": 3,
   "sent": false
  },
