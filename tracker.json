@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
-   "symbol": "KIN3TIQ",
-   "t": 1797780439200,
-   "price": 0.0002003,
-   "score": 69,
-   "rc": 1,
-   "checks": {
-    "h1": -5.5,
-    "h4": -49.6,
-    "h24": -87.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.9445831253120319
-  },
-  {
    "addr": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH",
    "symbol": "RUNES",
    "t": 1797794805358,
@@ -892,7 +875,8 @@
    "rc": 1,
    "checks": {
     "h1": -98.9,
-    "h4": -98.9
+    "h4": -98.9,
+    "h24": -99
    },
    "flags": {
     "sl": true
@@ -908,7 +892,8 @@
    "rc": 1,
    "checks": {
     "h1": 123.4,
-    "h4": 123.4
+    "h4": 123.4,
+    "h24": -3.9
    },
    "flags": {
     "tp": true
@@ -938,7 +923,14 @@
    "price": 0.0006125,
    "score": 58,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.8,
+    "h4": -99.8
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.0020587755102040818
   },
   {
    "addr": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
@@ -947,7 +939,14 @@
    "price": 0.0008955,
    "score": 54,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.8,
+    "h4": -99.8
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.001957565605806812
   },
   {
    "addr": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
@@ -956,14 +955,37 @@
    "price": 0.0002967,
    "score": 53,
    "rc": 1,
+   "checks": {
+    "h1": 64.4,
+    "h4": 64.4
+   },
+   "flags": {},
+   "peak": 1.6437478934951129
+  },
+  {
+   "addr": "GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump",
+   "symbol": "WAR",
+   "t": 1798485849247,
+   "price": 0.0002982,
+   "score": 98,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump",
+   "symbol": "PEACE",
+   "t": 1798485850704,
+   "price": 0.0002025,
+   "score": 75,
+   "rc": 1,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-28",
-  "runs": 1,
-  "checked": 38,
-  "alerts": 3,
+  "runs": 2,
+  "checked": 84,
+  "alerts": 5,
   "sent": false
  },
  "weekSent": "2026-11-22"
