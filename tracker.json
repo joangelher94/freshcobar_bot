@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "symbol": "BANTHROPIC",
-   "t": 1797873337682,
-   "price": 0.001258,
-   "score": 24,
-   "rc": 1,
-   "checks": {
-    "h1": 9.4,
-    "h4": 9.4,
-    "h24": -17.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.3402225755166932
-  },
-  {
    "addr": "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump",
    "symbol": "MEMEC",
    "t": 1797896133604,
@@ -848,7 +831,7 @@
    "flags": {
     "tp": true
    },
-   "peak": 4.87360970677452
+   "peak": 9.83485001685204
   },
   {
    "addr": "GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump",
@@ -921,7 +904,14 @@
    "price": 0.0002923,
    "score": 48,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -99.5,
+    "h4": -99.5
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.004526171741361615
   },
   {
    "addr": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
@@ -930,14 +920,30 @@
    "price": 0.0002323,
    "score": 40,
    "rc": 1,
+   "checks": {
+    "h1": -48,
+    "h4": -48
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.5204476969436074
+  },
+  {
+   "addr": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
+   "symbol": "ZEC",
+   "t": 1798565917376,
+   "price": 0.00009714,
+   "score": 76,
+   "rc": 29,
    "checks": {}
   }
  ],
  "day": {
   "date": "2026-12-29",
-  "runs": 1,
-  "checked": 43,
-  "alerts": 2,
+  "runs": 2,
+  "checked": 82,
+  "alerts": 3,
   "sent": false
  },
  "weekSent": "2026-11-22"
