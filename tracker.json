@@ -1,126 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-   "symbol": "SWEENY",
-   "t": 1797962677249,
-   "price": 0.0005049,
-   "score": 80,
-   "rc": 1,
-   "checks": {
-    "h1": -99.7,
-    "h4": -99.7,
-    "h24": -99.6
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.004262230144583086
-  },
-  {
-   "addr": "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump",
-   "symbol": "fomo",
-   "t": 1797962678580,
-   "price": 0.0001363,
-   "score": 64,
-   "rc": 1,
-   "checks": {
-    "h1": -99,
-    "h4": -99,
-    "h24": -99
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.01041085840058694
-  },
-  {
-   "addr": "GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump",
-   "symbol": "PILLMAS",
-   "t": 1797980181127,
-   "price": 0.0001218,
-   "score": 75,
-   "rc": 1,
-   "checks": {
-    "h1": -99.1,
-    "h4": -99.1,
-    "h24": -99.1
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.009269293924466336
-  },
-  {
-   "addr": "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW",
-   "symbol": "KISHU",
-   "t": 1797980182476,
-   "price": 0.0001045,
-   "score": 62,
-   "rc": 1,
-   "checks": {
-    "h1": -88.1,
-    "h4": -88.1,
-    "h24": -94.4
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.11923444976076554
-  },
-  {
-   "addr": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
-   "symbol": "ROBO",
-   "t": 1797980183818,
-   "price": 0.0002189,
-   "score": 56,
-   "rc": 14,
-   "checks": {
-    "h1": 63.8,
-    "h4": 63.8,
-    "h24": -99.3
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.637734125171311
-  },
-  {
-   "addr": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
-   "symbol": "SYRUP",
-   "t": 1797980185165,
-   "price": 0.00009517,
-   "score": 54,
-   "rc": 1,
-   "checks": {
-    "h1": 170.4,
-    "h4": 170.4,
-    "h24": -51.9
-   },
-   "flags": {
-    "tp": true,
-    "sl": true
-   },
-   "peak": 2.703583061889251
-  },
-  {
-   "addr": "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv",
-   "symbol": "zANT",
-   "t": 1797980186510,
-   "price": 0.0002165,
-   "score": 54,
-   "rc": 1,
-   "checks": {
-    "h1": -38.5,
-    "h4": -38.5,
-    "h24": -79.2
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.615242494226328
-  },
-  {
    "addr": "HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump",
    "symbol": "ZECC",
    "t": 1797994801130,
@@ -857,7 +737,8 @@
    "rc": 1,
    "checks": {
     "h1": -61.5,
-    "h4": -61.5
+    "h4": -61.5,
+    "h24": -99.7
    },
    "flags": {
     "sl": true
@@ -873,7 +754,8 @@
    "rc": 30,
    "checks": {
     "h1": -12.8,
-    "h4": -12.8
+    "h4": -12.8,
+    "h24": -99.8
    },
    "flags": {
     "sl": true
@@ -889,7 +771,8 @@
    "rc": 29,
    "checks": {
     "h1": 74.1,
-    "h4": 74.1
+    "h4": 74.1,
+    "h24": -99.8
    },
    "flags": {
     "sl": true
@@ -945,8 +828,8 @@
  ],
  "day": {
   "date": "2026-12-30",
-  "runs": 2,
-  "checked": 98,
+  "runs": 3,
+  "checked": 149,
   "alerts": 1,
   "sent": false
  },
