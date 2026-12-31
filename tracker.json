@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump",
-   "symbol": "ZECC",
-   "t": 1797994801130,
-   "price": 0.0001864,
-   "score": 71,
-   "rc": 1,
-   "checks": {
-    "h1": -99.4,
-    "h4": -99.4,
-    "h24": -99.3
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.007419527896995707
-  },
-  {
-   "addr": "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump",
-   "symbol": "Goonman",
-   "t": 1797994802470,
-   "price": 0.00009567,
-   "score": 61,
-   "rc": 1,
-   "checks": {
-    "h1": -53,
-    "h4": -53,
-    "h24": -82.8
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.46963520434828054
-  },
-  {
    "addr": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
    "symbol": "BTCC",
    "t": 1798018697326,
@@ -694,7 +660,7 @@
    "flags": {
     "sl": true
    },
-   "peak": 0.004731440301060554
+   "peak": 0.00481354772494013
   },
   {
    "addr": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
@@ -788,7 +754,8 @@
    "rc": 1,
    "checks": {
     "h1": -0.7,
-    "h4": -0.7
+    "h4": -0.7,
+    "h24": -99.7
    },
    "flags": {
     "sl": true
@@ -804,7 +771,8 @@
    "rc": 1,
    "checks": {
     "h1": -36.8,
-    "h4": -36.8
+    "h4": -36.8,
+    "h24": -98.6
    },
    "flags": {
     "sl": true
@@ -828,10 +796,10 @@
  ],
  "day": {
   "date": "2026-12-30",
-  "runs": 3,
-  "checked": 149,
+  "runs": 4,
+  "checked": 201,
   "alerts": 1,
-  "sent": false
+  "sent": true
  },
  "weekSent": "2026-11-22"
 }
