@@ -1,23 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
-   "symbol": "BTCC",
-   "t": 1798018697326,
-   "price": 0.0003236,
-   "score": 79,
-   "rc": 1,
-   "checks": {
-    "h1": -99.6,
-    "h4": -99.6,
-    "h24": -99.6
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.0041409147095179235
-  },
-  {
    "addr": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE",
    "symbol": "CHIPS",
    "t": 1798044670675,
@@ -788,18 +771,19 @@
    "rc": 29,
    "checks": {
     "h1": 46.7,
-    "h4": 46.7
+    "h4": 46.7,
+    "h24": 62.4
    },
    "flags": {},
-   "peak": 1.4670682730923694
+   "peak": 1.6240963855421686
   }
  ],
  "day": {
-  "date": "2026-12-30",
-  "runs": 4,
-  "checked": 201,
-  "alerts": 1,
-  "sent": true
+  "date": "2026-12-31",
+  "runs": 1,
+  "checked": 46,
+  "alerts": 0,
+  "sent": false
  },
  "weekSent": "2026-11-22"
 }
