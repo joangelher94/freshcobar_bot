@@ -1,74 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump",
-   "symbol": "ELONIUS",
-   "t": 1798062055581,
-   "price": 0.0002579,
-   "score": 86,
-   "rc": 1,
-   "checks": {
-    "h1": 42,
-    "h4": 42,
-    "h24": -99.5
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.4195424583171774
-  },
-  {
-   "addr": "6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump",
-   "symbol": "Assthropic",
-   "t": 1798062056912,
-   "price": 0.0001825,
-   "score": 73,
-   "rc": 1,
-   "checks": {
-    "h1": -81.1,
-    "h4": -81.1,
-    "h24": -99.3
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.18854794520547946
-  },
-  {
-   "addr": "7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump",
-   "symbol": "Monkey",
-   "t": 1798062058296,
-   "price": 0.0001235,
-   "score": 61,
-   "rc": 1,
-   "checks": {
-    "h1": -98.9,
-    "h4": -98.9,
-    "h24": -98.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.012744939271255062
-  },
-  {
-   "addr": "E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump",
-   "symbol": "Elephantidae",
-   "t": 1798062059621,
-   "price": 0.0001315,
-   "score": 58,
-   "rc": 1,
-   "checks": {
-    "h1": -98.9,
-    "h4": -98.9,
-    "h24": -98.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.010737642585551332
-  },
-  {
    "addr": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
    "symbol": "Ultron",
    "t": 1798145391127,
@@ -718,13 +650,18 @@
    "price": 0.0001612,
    "score": 31,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -4.3,
+    "h4": -4.3
+   },
+   "flags": {},
+   "peak": 0.9571960297766751
   }
  ],
  "day": {
   "date": "2026-12-31",
-  "runs": 2,
-  "checked": 95,
+  "runs": 3,
+  "checked": 147,
   "alerts": 1,
   "sent": false
  },
