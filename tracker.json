@@ -654,14 +654,25 @@
     "h1": -4.3,
     "h4": -4.3
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 0.9571960297766751
+  },
+  {
+   "addr": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+   "symbol": "$LEANBOY",
+   "t": 1798780498371,
+   "price": 0.0004988,
+   "score": 37,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
-  "date": "2026-12-31",
-  "runs": 3,
-  "checked": 147,
+  "date": "2027-01-01",
+  "runs": 1,
+  "checked": 51,
   "alerts": 1,
   "sent": false
  },
