@@ -666,13 +666,18 @@
    "price": 0.0004988,
    "score": 37,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 16.3,
+    "h4": 16.3
+   },
+   "flags": {},
+   "peak": 1.163392141138733
   }
  ],
  "day": {
   "date": "2027-01-01",
-  "runs": 1,
-  "checked": 51,
+  "runs": 2,
+  "checked": 100,
   "alerts": 1,
   "sent": false
  },
