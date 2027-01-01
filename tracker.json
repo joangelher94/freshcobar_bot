@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
-   "symbol": "Ultron",
-   "t": 1798145391127,
-   "price": 0.0001799,
-   "score": 53,
-   "rc": 1,
-   "checks": {
-    "h1": -46.3,
-    "h4": -46.3,
-    "h24": -60.1
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.5369093941078377
-  },
-  {
-   "addr": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-   "symbol": "ZECT",
-   "t": 1798145392602,
-   "price": 0.0002775,
-   "score": 41,
-   "rc": 1,
-   "checks": {
-    "h1": 11,
-    "h4": 11,
-    "h24": -28.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.3048648648648649
-  },
-  {
    "addr": "5bJb9LTTogDd9HATCypShSpb9QeL24hyb7XQ8ZVLpump",
    "symbol": "KEKIUS",
    "t": 1798159997635,
@@ -652,7 +618,8 @@
    "rc": 1,
    "checks": {
     "h1": -4.3,
-    "h4": -4.3
+    "h4": -4.3,
+    "h24": -68.3
    },
    "flags": {
     "sl": true
@@ -676,8 +643,8 @@
  ],
  "day": {
   "date": "2027-01-01",
-  "runs": 2,
-  "checked": 100,
+  "runs": 3,
+  "checked": 153,
   "alerts": 1,
   "sent": false
  },
