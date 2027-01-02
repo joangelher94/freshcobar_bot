@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
-   "symbol": "SANT",
-   "t": 1798182636455,
-   "price": 0.0003583,
-   "score": 100,
-   "rc": 1,
-   "checks": {
-    "h1": -18.8,
-    "h4": -18.8,
-    "h24": -99.5
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 1.3206809935807984
-  },
-  {
-   "addr": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
-   "symbol": "2099",
-   "t": 1798182638924,
-   "price": 0.0002086,
-   "score": 53,
-   "rc": 1,
-   "checks": {
-    "h1": -68.1,
-    "h4": -68.1,
-    "h24": -87.3
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.5009587727708533
-  },
-  {
    "addr": "C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump",
    "symbol": "JELLYINU",
    "t": 1798229683658,
@@ -601,7 +567,8 @@
    "rc": 1,
    "checks": {
     "h1": 16.3,
-    "h4": 16.3
+    "h4": 16.3,
+    "h24": -61
    },
    "flags": {
     "sl": true
@@ -610,10 +577,10 @@
   }
  ],
  "day": {
-  "date": "2027-01-01",
-  "runs": 4,
-  "checked": 206,
-  "alerts": 1,
+  "date": "2027-01-02",
+  "runs": 1,
+  "checked": 39,
+  "alerts": 0,
   "sent": false
  },
  "weekSent": "2026-11-22"
