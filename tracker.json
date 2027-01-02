@@ -1,40 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "5bJb9LTTogDd9HATCypShSpb9QeL24hyb7XQ8ZVLpump",
-   "symbol": "KEKIUS",
-   "t": 1798159997635,
-   "price": 0.00005932,
-   "score": 77,
-   "rc": 1,
-   "checks": {
-    "h1": -43.4,
-    "h4": -43.4,
-    "h24": -71.6
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.5660822656776804
-  },
-  {
-   "addr": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
-   "symbol": "JellyJelly",
-   "t": 1798159999058,
-   "price": 0.0001378,
-   "score": 58,
-   "rc": 29,
-   "checks": {
-    "h1": -98.9,
-    "h4": -98.9,
-    "h24": -98.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.012075471698113209
-  },
-  {
    "addr": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
    "symbol": "SANT",
    "t": 1798182636455,
@@ -637,14 +603,16 @@
     "h1": 16.3,
     "h4": 16.3
    },
-   "flags": {},
+   "flags": {
+    "sl": true
+   },
    "peak": 1.163392141138733
   }
  ],
  "day": {
   "date": "2027-01-01",
-  "runs": 3,
-  "checked": 153,
+  "runs": 4,
+  "checked": 206,
   "alerts": 1,
   "sent": false
  },
