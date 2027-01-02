@@ -1,57 +1,6 @@
 {
  "alerts": [
   {
-   "addr": "C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump",
-   "symbol": "JELLYINU",
-   "t": 1798229683658,
-   "price": 0.0001032,
-   "score": 100,
-   "rc": 1,
-   "checks": {
-    "h1": -98.9,
-    "h4": -98.9,
-    "h24": -98.9
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.011472868217054264
-  },
-  {
-   "addr": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
-   "symbol": "wobbles",
-   "t": 1798229685088,
-   "price": 0.0001073,
-   "score": 75,
-   "rc": 1,
-   "checks": {
-    "h1": -11,
-    "h4": -98.6,
-    "h24": -98.7
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.8898415657036346
-  },
-  {
-   "addr": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
-   "symbol": "GOAT",
-   "t": 1798229687668,
-   "price": 0.0002824,
-   "score": 67,
-   "rc": 29,
-   "checks": {
-    "h1": -10.3,
-    "h4": -31.4,
-    "h24": -66
-   },
-   "flags": {
-    "sl": true
-   },
-   "peak": 0.8973087818696884
-  },
-  {
    "addr": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
    "symbol": "JellyStocks",
    "t": 1798260631641,
@@ -582,7 +531,14 @@
    "price": 0.0001616,
    "score": 77,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": 139.5,
+    "h4": 139.5
+   },
+   "flags": {
+    "tp": true
+   },
+   "peak": 2.39480198019802
   },
   {
    "addr": "2KDyNrp1WAuMZs4JwU5tti77tVrvzUYZT1QyF8xYpump",
@@ -591,13 +547,20 @@
    "price": 0.0001193,
    "score": 67,
    "rc": 1,
-   "checks": {}
+   "checks": {
+    "h1": -98.9,
+    "h4": -98.9
+   },
+   "flags": {
+    "sl": true
+   },
+   "peak": 0.010804694048616933
   }
  ],
  "day": {
   "date": "2027-01-02",
-  "runs": 2,
-  "checked": 84,
+  "runs": 3,
+  "checked": 134,
   "alerts": 2,
   "sent": false
  },
