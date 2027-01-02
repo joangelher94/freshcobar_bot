@@ -574,13 +574,31 @@
     "sl": true
    },
    "peak": 1.163392141138733
+  },
+  {
+   "addr": "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump",
+   "symbol": "XGames",
+   "t": 1798904878336,
+   "price": 0.0001616,
+   "score": 77,
+   "rc": 1,
+   "checks": {}
+  },
+  {
+   "addr": "2KDyNrp1WAuMZs4JwU5tti77tVrvzUYZT1QyF8xYpump",
+   "symbol": "MCF",
+   "t": 1798904879779,
+   "price": 0.0001193,
+   "score": 67,
+   "rc": 1,
+   "checks": {}
   }
  ],
  "day": {
   "date": "2027-01-02",
-  "runs": 1,
-  "checked": 39,
-  "alerts": 0,
+  "runs": 2,
+  "checked": 84,
+  "alerts": 2,
   "sent": false
  },
  "weekSent": "2026-11-22"
